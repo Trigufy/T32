@@ -4,8 +4,9 @@
   "season": "",
   "siegesLeftOverride": {},
   "rate": 8.254,
-  "win": 18,
-  "second": 3,
+  "_scoring": "Season 23 points (victory point difference 10 to -10): 1st +15, 2nd +6, 3rd -2. Season 22 and earlier were +18 / +3 / -2.",
+  "win": 15,
+  "second": 6,
   "third": -2,
   "servers": [
     {"label": "Global", "key": "global", "timeZone": "America/Los_Angeles"},

@@ -276,7 +276,7 @@ footer strong{color:var(--ink);font-weight:600}
           <div class="field" style="justify-content:flex-end">
             <button class="btn" id="resetDefaults" type="button">Trig's defaults</button>
           </div>
-          <p class="hint wide">Trig's defaults: +8.254 per siege; 1st +18, 2nd +3, 3rd −2.</p>
+          <p class="hint wide">Trig's defaults: +8.254 per siege; 1st +15, 2nd +6, 3rd −2 (Season 23 scoring).</p>
         </div>
       </details>
     </section>
@@ -303,8 +303,8 @@ footer strong{color:var(--ink);font-weight:600}
       </div>
       <input class="ctl" id="search" type="search" placeholder="Find a guild" aria-label="Find a guild" autocomplete="off">
       <div class="legend">
-        <span><i class="sw m1"></i><span id="lg1">1st +18</span></span>
-        <span><i class="sw m2"></i><span id="lg2">2nd +3</span></span>
+        <span><i class="sw m1"></i><span id="lg1">1st +15</span></span>
+        <span><i class="sw m2"></i><span id="lg2">2nd +6</span></span>
         <span><i class="sw m3"></i><span id="lg3">3rd −2</span></span>
       </div>
       <div class="tablewrap">
@@ -337,7 +337,7 @@ footer strong{color:var(--ink);font-weight:600}
 
 <script>
 /* CORE START */
-const DEF = {rate: 8.254, win: 18, second: 3, third: -2};
+const DEF = {rate: 8.254, win: 15, second: 6, third: -2};
 
 function toNum(v, d){
   if (typeof v === "number") return Number.isFinite(v) ? v : d;

@@ -126,7 +126,7 @@ footer strong{color:var(--ink);font-weight:600}
     </div>
     <input class="ctl" id="search" type="search" placeholder="Find a guild" aria-label="Find a guild" autocomplete="off">
     <div class="legend">
-      <span><i class="sw m1"></i><span id="lg1">1st +18</span></span><span><i class="sw m2"></i><span id="lg2">2nd +3</span></span><span><i class="sw m3"></i><span id="lg3">3rd −2</span></span>
+      <span><i class="sw m1"></i><span id="lg1">1st +15</span></span><span><i class="sw m2"></i><span id="lg2">2nd +6</span></span><span><i class="sw m3"></i><span id="lg3">3rd −2</span></span>
     </div>
     <div class="tablewrap">
       <table>
@@ -138,7 +138,7 @@ footer strong{color:var(--ink);font-weight:600}
 
   <footer>
     <p><a href="predictor.html">Run your own projection</a> with Trig's T32 Predictor, including a ready-to-paste Discord post.</p>
-    <p><strong>Trig's Algorithm v1.0.</strong> Cutoff = 32nd-place score + 8.254 × sieges left, rounded up. Scoring: 1st +18, 2nd +3, 3rd −2.</p>
+    <p><strong>Trig's Algorithm v1.0.</strong> Cutoff = 32nd-place score + <span id="fRate">8.254</span> × sieges left, rounded up. Scoring: <span id="fScore">1st +15, 2nd +6, 3rd −2</span>.</p>
     <p>Leaderboard data from <a href="https://swgt.io/leaderboards/siege/" target="_blank" rel="noopener">swgt.io</a>, refreshed automatically after each siege.</p>
     <p>Reaching the projected cutoff is a mathematical projection, not a guarantee of T32 qualification.</p>
   </footer>
@@ -195,6 +195,7 @@ footer strong{color:var(--ink);font-weight:600}
     $("target").textContent = c.target == null ? "—" : c.target;
     $("left").textContent = c.N;
     $("lg1").textContent = "1st " + fmtSigned(c.W); $("lg2").textContent = "2nd " + fmtSigned(c.S); $("lg3").textContent = "3rd " + fmtSigned(c.L);
+    $("fRate").textContent = String(c.rate); $("fScore").textContent = "1st " + fmtSigned(c.W) + ", 2nd " + fmtSigned(c.S) + ", 3rd " + fmtSigned(c.L);
     var how = [];
     if (c.cutRow){
       how.push("<span>Projected cutoff <b>" + c.projected.toFixed(3) + "</b>: 32nd place <strong>" + esc(c.cutRow.name) + " · " + c.cutRow.points + "</strong> + <strong>" + esc(String(c.rate)) + " × " + c.N + "</strong> siege" + (c.N === 1 ? "" : "s") + ".</span>");
