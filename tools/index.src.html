@@ -178,8 +178,10 @@ footer strong{color:var(--ink);font-weight:600}
     $("eyebrow").textContent = "Summoners War · Siege tournament · " + server + (DATA.season ? " · " + DATA.season : "");
     $("updated").textContent = b.lastUpdated ? "swgt.io data updated " + fmtDate(b.lastUpdated, true) : "";
     var aw = b.awaiting || [];
-    $("awaiting").hidden = !aw.length;
-    if (aw.length){
+    $("awaiting").hidden = !aw.length && !b.preseason;
+    if (b.preseason){
+      $("awaiting").innerHTML = "<strong>" + esc(DATA.season || "The new season") + " starts " + esc(fmtDay(DATA.seasonStart)) + ".</strong> Until its first results post, this table shows last season's final standings, projected over the new season's " + b.remaining + " sieges.";
+    } else if (aw.length){
       var r = aw[aw.length - 1];
       var span = function(a, z){
         var A = String(a).split("-"), Z = String(z).split("-");
