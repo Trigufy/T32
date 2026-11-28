@@ -276,7 +276,7 @@ footer strong{color:var(--ink);font-weight:600}
           <div class="field" style="justify-content:flex-end">
             <button class="btn" id="resetDefaults" type="button">Trig's defaults</button>
           </div>
-          <p class="hint wide">Trig's defaults: +8.254 per siege; 1st +15, 2nd +6, 3rd −2 (Season 23 scoring).</p>
+          <p class="hint wide">Trig's defaults: +8.089 per siege; 1st +15, 2nd +6, 3rd −2 (Season 23 points).</p>
         </div>
       </details>
     </section>
@@ -330,14 +330,14 @@ footer strong{color:var(--ink);font-weight:600}
 
   <footer>
     <p><a href="./">← Back to the T32 table</a></p>
-    <p><strong>Trig's Algorithm v1.0.</strong> Cutoff = 32nd-place score + 8.254 × sieges left, rounded up. Each guild gets the record with the fewest 1st places, then the fewest 2nd places, that reaches it.</p>
+    <p><strong>Trig's Algorithm v1.0.</strong> Cutoff = 32nd-place score + 8.089 × sieges left, rounded up. Each guild gets the record with the fewest 1st places, then the fewest 2nd places, that reaches it.</p>
     <p>Reaching the projected cutoff is a mathematical projection, not a guarantee of T32 qualification.</p>
   </footer>
 </div>
 
 <script>
 /* CORE START */
-const DEF = {rate: 8.254, win: 15, second: 6, third: -2};
+const DEF = {rate: 8.089, win: 15, second: 6, third: -2};
 
 function toNum(v, d){
   if (typeof v === "number") return Number.isFinite(v) ? v : d;
