@@ -1,6 +1,7 @@
 {
  "season": "Season 23",
- "cutoffDate": "2026-10-30",
+ "seasonStart": "2026-11-30",
+ "cutoffDate": "2027-02-26",
  "rate": 8.254,
  "win": 15,
  "second": 6,
@@ -506,14 +507,10 @@
      1468
     ]
    ],
-   "remaining": 0,
+   "remaining": 26,
    "awaiting": [],
-   "history": [
-    {
-     "left": 0,
-     "cut32": 1493
-    }
-   ]
+   "preseason": true,
+   "history": []
   },
   "Europe": {
    "key": "europe",
@@ -1020,14 +1017,10 @@
      1460
     ]
    ],
-   "remaining": 0,
+   "remaining": 26,
    "awaiting": [],
-   "history": [
-    {
-     "left": 0,
-     "cut32": 1482
-    }
-   ]
+   "preseason": true,
+   "history": []
   },
   "Asia+China": {
    "key": "asiaChina",
@@ -1529,14 +1522,10 @@
      1459
     ]
    ],
-   "remaining": 0,
+   "remaining": 26,
    "awaiting": [],
-   "history": [
-    {
-     "left": 0,
-     "cut32": 1478
-    }
-   ]
+   "preseason": true,
+   "history": []
   },
   "Japan+Korea": {
    "key": "japanKorea",
@@ -2043,14 +2032,10 @@
      1420
     ]
    ],
-   "remaining": 0,
+   "remaining": 26,
    "awaiting": [],
-   "history": [
-    {
-     "left": 0,
-     "cut32": 1455
-    }
-   ]
+   "preseason": true,
+   "history": []
   }
  }
 }
