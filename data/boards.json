@@ -9,7 +9,7 @@
  "servers": {
   "Global": {
    "key": "global",
-   "lastUpdated": "2026-12-02T14:36:00.000Z",
+   "lastUpdated": "2026-12-02T18:06:00.000Z",
    "rows": [
     [
      1,
@@ -524,7 +524,7 @@
   },
   "Europe": {
    "key": "europe",
-   "lastUpdated": "2026-12-02T15:12:00.000Z",
+   "lastUpdated": "2026-12-02T19:31:00.000Z",
    "rows": [
     [
      1,
@@ -1039,7 +1039,7 @@
   },
   "Asia+China": {
    "key": "asiaChina",
-   "lastUpdated": "2026-12-02T13:08:00.000Z",
+   "lastUpdated": "2026-12-02T17:29:00.000Z",
    "rows": [
     [
      1,
