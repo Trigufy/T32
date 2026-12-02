@@ -5,6 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const {parseSiege} = require('./swgt-parse.js');
 const {siegesLeft, awaitingResults} = require('./sieges.js');
+const firstTz = s => (s.servers && s.servers[0] && s.servers[0].timeZone) || 'America/Los_Angeles';
 
 const ROOT = path.join(__dirname, '..');
 const SETTINGS = path.join(ROOT, 'data', 'settings.json');
@@ -40,6 +41,8 @@ async function main(){
   const sameSeason = !prev.season || prev.season === season;
   const out = {
     season, seasonStart: settings.seasonStart || '', cutoffDate: settings.cutoffDate || '',
+    seasonSieges: settings.seasonStart ? siegesLeft(new Date(Date.parse(settings.seasonStart + 'T00:00:00Z') - 1).toISOString(), settings.cutoffDate, firstTz(settings), settings.siegeEndsAt || '23:00', settings.seasonStart) : null,
+    replayRise: Array.isArray(settings.replayRise) ? settings.replayRise : null,
     rate: settings.rate, win: settings.win, second: settings.second, third: settings.third,
     servers: {}
   };
@@ -71,7 +74,7 @@ async function main(){
     // One 32nd-place score per "sieges left" value, so the page can show the real rise per siege.
     const hist = new Map(((sameSeason && old && old.history) || []).map(h => [h.left, h]));
     const c = cut32(board.rows);
-    if (c != null && !board.preseason) hist.set(board.remaining, {left: board.remaining, cut32: c});
+    if (c != null && !board.preseason) hist.set(board.remaining, {left: board.remaining, cut32: c, at: board.lastUpdated});
     if (board.preseason) hist.clear();
     board.history = [...hist.values()].sort((a, b) => b.left - a.left);
     out.servers[s.label] = board;

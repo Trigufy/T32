@@ -15,6 +15,7 @@
   --accent:#3d41b8; --accent-ink:#ffffff; --accent-soft:#e6e7fb;
   --gold:#9c6c0a; --gold-soft:#f6ecd2; --silver:#5f6679; --silver-soft:#e8eaf0; --bronze:#94542a; --bronze-soft:#f4e3d6;
   --good:#167a54; --good-soft:#ddf2e8; --bad:#b3362d; --bad-soft:#f8e1de;
+  --c-actual:#3d41b8; --c-proj:#9c6c0a;
   --f-display:"Marcellus", "Cinzel", Georgia, "Times New Roman", serif;
   --f-body:"Barlow", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --f-data:"Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
@@ -26,6 +27,7 @@
     --accent:#9599ff; --accent-ink:#11132a; --accent-soft:#262961;
     --gold:#e3b653; --gold-soft:#372d13; --silver:#b8bed2; --silver-soft:#272b3a; --bronze:#dc9661; --bronze-soft:#38261a;
     --good:#55c695; --good-soft:#163428; --bad:#f2827a; --bad-soft:#3c1f1d;
+    --c-actual:#7377ea; --c-proj:#c08b2a;
     color-scheme:dark;
   }
 }
@@ -94,6 +96,22 @@ tr.line td{padding:0;border-bottom:0}
 .lineinner{display:flex;align-items:center;gap:10px;color:var(--gold);font-family:var(--f-data);font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:7px 0;white-space:nowrap}
 .lineinner::before,.lineinner::after{content:"";height:2px;background:var(--gold);flex:1}
 tr.empty td{padding:22px 10px;color:var(--muted);text-align:center}
+h2{font-family:var(--f-display);font-weight:400;margin:0;font-size:22px;line-height:1.2;text-wrap:balance}
+.tr-head{display:flex;justify-content:space-between;align-items:baseline;gap:4px 12px;flex-wrap:wrap}
+.tr-lead{font-size:15px;max-width:68ch}
+.tr-lead strong{font-weight:600;font-variant-numeric:tabular-nums}
+.tr-legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--muted)}
+.tr-legend span{display:inline-flex;gap:6px;align-items:center}
+.ln{width:18px;height:0;border-top:2px solid;display:inline-block}
+.ln.actual{border-color:var(--c-actual)}.ln.proj{border-color:var(--c-proj)}.ln.path{border-color:var(--c-proj);border-top-style:dashed}
+.fig{position:relative;height:260px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig text{font-family:var(--f-data);font-size:13px;fill:var(--muted);font-variant-numeric:tabular-nums}
+.fig text.lab{font-size:14px;font-weight:600;fill:var(--ink)}
+.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:13px;line-height:1.4;box-shadow:0 4px 14px rgba(0,0,0,.14);white-space:nowrap;z-index:2}
+.tip b{font-family:var(--f-data);font-size:15px;font-weight:600}
+.tr-table summary{cursor:pointer;font-weight:600;font-size:14px;padding:4px 0}
+.tr-table table{margin-top:6px}
 footer{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
 footer strong{color:var(--ink);font-weight:600}
 @media (prefers-reduced-motion:no-preference){.srv,.chip{transition:background-color .15s,border-color .15s}}
@@ -134,6 +152,19 @@ footer strong{color:var(--ink);font-weight:600}
         <tbody id="tbody"></tbody>
       </table>
     </div>
+  </section>
+
+  <section class="card" id="tracker" aria-labelledby="trTitle">
+    <div class="tr-head"><h2 id="trTitle">Cutoff tracker</h2><span class="label" id="trWhere"></span></div>
+    <p class="tr-lead" id="trLead"></p>
+    <div class="tr-legend" aria-hidden="true">
+      <span><i class="ln actual"></i>32nd-place score</span><span><i class="ln proj"></i>Projected cutoff</span><span><i class="ln path"></i>Assumed climb to the cutoff</span>
+    </div>
+    <div class="fig" id="trFig"><svg id="trSvg" role="img" aria-label="32nd-place score and projected cutoff after each siege this season"></svg><div class="tip" id="trTip" hidden></div></div>
+    <details class="tr-table"><summary>Siege by siege</summary>
+      <div class="tablewrap"><table><thead><tr><th>Siege</th><th>swgt.io data</th><th class="num">32nd place</th><th class="num">Rise</th><th class="num">Projected cutoff</th></tr></thead><tbody id="trBody"></tbody></table></div>
+    </details>
+    <p class="small muted" id="trNote"></p>
   </section>
 
   <footer>
@@ -232,7 +263,83 @@ footer strong{color:var(--ink);font-weight:600}
     });
     if (!shown) html = '<tr class="empty"><td colspan="5">No guilds match.</td></tr>';
     $("tbody").innerHTML = html;
+    tracker(b);
   }
+
+  // ---- Cutoff tracker: is the assumed rise per siege holding up? ----
+  var tr = {pts: [], tot: 0};
+  function tracker(b){
+    var rate = +DATA.rate, h = (b.history || []).filter(function(x){ return x && isFinite(x.cut32) && isFinite(x.left); }).sort(function(x, y){ return y.left - x.left; });
+    var tot = DATA.seasonSieges || (h.length ? h[0].left + 1 : 0);
+    tr.tot = tot;
+    tr.pts = h.map(function(x){ var p = x.cut32 + rate * x.left; return {n: tot - x.left, left: x.left, cut: x.cut32, proj: p, target: Math.ceil(Math.round(p * 1000) / 1000), at: x.at}; });
+    $("trWhere").textContent = server + (DATA.season ? " · " + DATA.season : "");
+    var P = tr.pts, lead;
+    if (!P.length) lead = "Tracking starts when this season's first results post.";
+    else if (P.length === 1) lead = "After siege " + P[0].n + ", 32nd place is <strong>" + P[0].cut + "</strong> and the projected cutoff is <strong>" + P[0].target + "</strong>. The trend appears after the next siege's results.";
+    else {
+      var a = P[0], z = P[P.length - 1], k = z.n - a.n, rise = z.cut - a.cut;
+      lead = "Over the last " + k + " siege" + (k === 1 ? "" : "s") + ", 32nd place rose <strong>" + rise + "</strong> (" + (rise / k).toFixed(1) + " a siege; the projection assumes " + rate + "). The projected cutoff moved from <strong>" + a.target + "</strong> to <strong>" + z.target + "</strong>.";
+      var rr = DATA.replayRise;
+      if (rr && a.n >= 1 && z.n <= rr.length) lead += " Season 22, replayed with the new points, rose <strong>" + (rr[z.n - 1] - rr[a.n - 1]) + "</strong> over the same sieges.";
+    }
+    $("trLead").innerHTML = lead;
+    var rr2 = DATA.replayRise, note = "If " + rate + " is right, the projected cutoff stays level from siege to siege. If it keeps climbing, 32nd place is rising faster than " + rate + " a siege; if it keeps falling, slower.";
+    if (rr2 && rr2.length >= 12){ var L = rr2.length - 1, t = 0; for (var i = 1; i <= 12; i++) t += (rr2[L] - rr2[L - i]) / i; note += " In Season 22 replayed with the new points, 32nd place climbed " + ((rr2[9] - rr2[0]) / 9).toFixed(1) + " a siege over the first 10 sieges and " + (t / 12).toFixed(1) + " over the last 12, so a faster climb early in the season is normal."; }
+    $("trNote").textContent = note;
+    $("trBody").innerHTML = P.length ? P.slice().reverse().map(function(p, i, arr){
+      var prev = arr[i + 1], r = prev ? p.cut - prev.cut : null, per = prev && p.n - prev.n > 1 ? " (" + (p.n - prev.n) + " sieges)" : "";
+      return "<tr><td>" + p.n + "</td><td>" + esc(p.at ? fmtDate(p.at, false) : "") + '</td><td class="num">' + p.cut + '</td><td class="num">' + (r == null ? "—" : (r >= 0 ? "+" : "\u2212") + Math.abs(r) + per) + '</td><td class="num">' + p.target + "</td></tr>";
+    }).join("") : '<tr class="empty"><td colspan="5">No results this season yet.</td></tr>';
+    drawTracker();
+  }
+  function drawTracker(){
+    var s = $("trSvg"), W = s.clientWidth, H = s.clientHeight, P = tr.pts, tot = tr.tot;
+    $("trTip").hidden = true;
+    if (!W || !H) return;
+    if (!P.length || !tot){ s.innerHTML = '<text x="' + (W / 2) + '" y="' + (H / 2) + '" text-anchor="middle">The chart fills in as results post.</text>'; return; }
+    var narrow = W < 520, ml = 44, mr = narrow ? 10 : 132, mt = 14, mb = 42;
+    var z = P[P.length - 1];
+    var lo = Math.min.apply(null, P.map(function(p){ return p.cut; })), hi = Math.max.apply(null, P.map(function(p){ return p.proj; }).concat([z.proj]));
+    var span = Math.max(hi - lo, 20), steps = [5, 10, 20, 25, 50, 100, 200], step = steps[steps.length - 1];
+    for (var i = 0; i < steps.length; i++) if (span / steps[i] <= 5){ step = steps[i]; break; }
+    var y0 = Math.floor((lo - step * 0.3) / step) * step, y1 = Math.ceil((hi + step * 0.3) / step) * step;
+    var X = function(n){ return ml + (W - ml - mr) * n / tot; }, Y = function(v){ return mt + (H - mt - mb) * (1 - (v - y0) / (y1 - y0)); };
+    var g = "";
+    for (var v = y0; v <= y1 + 0.001; v += step){ g += '<line x1="' + ml + '" x2="' + (W - mr) + '" y1="' + Y(v) + '" y2="' + Y(v) + '" style="stroke:var(--line)" stroke-width="1"/>' + '<text x="' + (ml - 6) + '" y="' + (Y(v) + 4) + '" text-anchor="end">' + v + "</text>"; }
+    var xstep = narrow ? 10 : 5;
+    for (var n = 0; n <= tot; n += xstep) if (n === 0 || tot - n >= xstep / 2) g += '<text x="' + X(n) + '" y="' + (H - mb + 18) + '" text-anchor="middle">' + n + "</text>";
+    g += '<text x="' + X(tot) + '" y="' + (H - mb + 18) + '" text-anchor="middle">' + tot + "</text>";
+    g += '<text x="' + ((ml + W - mr) / 2) + '" y="' + (H - 4) + '" text-anchor="middle">Sieges played this season</text>';
+    var line = function(key){ return P.map(function(p){ return X(p.n) + "," + Y(p[key]); }).join(" "); };
+    g += '<line x1="' + X(z.n) + '" y1="' + Y(z.cut) + '" x2="' + X(tot) + '" y2="' + Y(z.proj) + '" style="stroke:var(--c-proj)" stroke-width="2" stroke-dasharray="5 5" fill="none"/>';
+    if (P.length > 1){ g += '<polyline points="' + line("proj") + '" fill="none" style="stroke:var(--c-proj)" stroke-width="2" stroke-linejoin="round"/>'; g += '<polyline points="' + line("cut") + '" fill="none" style="stroke:var(--c-actual)" stroke-width="2" stroke-linejoin="round"/>'; }
+    P.forEach(function(p){
+      g += '<circle cx="' + X(p.n) + '" cy="' + Y(p.proj) + '" r="4" style="fill:var(--c-proj);stroke:var(--surface)" stroke-width="2"/>';
+      g += '<circle cx="' + X(p.n) + '" cy="' + Y(p.cut) + '" r="4" style="fill:var(--c-actual);stroke:var(--surface)" stroke-width="2"/>';
+    });
+    g += '<circle cx="' + X(tot) + '" cy="' + Y(z.proj) + '" r="4" style="fill:var(--surface);stroke:var(--c-proj)" stroke-width="2"/>';
+    if (!narrow){
+      g += '<text class="lab" x="' + (X(tot) + 10) + '" y="' + (Y(z.proj) + 5) + '">Cutoff ' + z.target + "</text>";
+      g += '<text class="lab" x="' + (X(z.n) + 10) + '" y="' + (Y(z.cut) + 18) + '">32nd ' + z.cut + "</text>";
+    }
+    var half = Math.max(8, (W - ml - mr) / tot / 2);
+    P.forEach(function(p, i){ g += '<rect class="hit" data-i="' + i + '" x="' + (X(p.n) - half) + '" y="' + mt + '" width="' + (2 * half) + '" height="' + (H - mt - mb) + '" fill="transparent"/>'; });
+    s.innerHTML = g;
+    [].forEach.call(s.querySelectorAll(".hit"), function(r){
+      var show = function(){
+        var p = P[+r.getAttribute("data-i")], prev = P[+r.getAttribute("data-i") - 1], tip = $("trTip");
+        tip.innerHTML = "After siege " + p.n + (p.at ? " · " + esc(fmtDate(p.at, false)) : "") + "<br>32nd place <b>" + p.cut + "</b>" + (prev ? " (" + (p.cut - prev.cut >= 0 ? "+" : "\u2212") + Math.abs(p.cut - prev.cut) + ")" : "") + "<br>Projected cutoff <b>" + p.target + "</b>";
+        tip.hidden = false;
+        var x = X(p.n), w = tip.offsetWidth;
+        tip.style.left = Math.min(Math.max(0, x - w / 2), W - w) + "px";
+        tip.style.top = Math.max(0, Y(Math.max(p.proj, p.cut)) - tip.offsetHeight - 12) + "px";
+      };
+      r.addEventListener("mouseenter", show); r.addEventListener("click", show);
+      r.addEventListener("mouseleave", function(){ $("trTip").hidden = true; });
+    });
+  }
+  if (window.ResizeObserver){ var trRO = new ResizeObserver(function(){ drawTracker(); }); trRO.observe($("trFig")); }
 
   if (!DATA || !names.length){ $("tbody").innerHTML = '<tr class="empty"><td colspan="5">Leaderboard data is loading. Check back after the next update.</td></tr>'; return; }
   $("servers").addEventListener("click", function(e){

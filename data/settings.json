@@ -10,6 +10,8 @@
   "win": 15,
   "second": 6,
   "third": -2,
+  "_replayRise": "Season 22 replayed with Season 23 points: how far the Global 32nd-place score had risen since siege 1, after each siege. The cutoff tracker compares Season 23 against it.",
+  "replayRise": [0,10,19,27,39,46,55,63,70,80,89,96,106,115,122,132,138,145,157,161,172,177,187,198,204],
   "servers": [
     {"label": "Global", "key": "global", "timeZone": "America/Los_Angeles"},
     {"label": "Europe", "key": "europe", "timeZone": "Europe/Berlin"},
