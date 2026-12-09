@@ -289,7 +289,7 @@ footer strong{color:var(--ink);font-weight:600}
     $("trNote").textContent = note;
     $("trBody").innerHTML = P.length ? P.slice().reverse().map(function(p, i, arr){
       var prev = arr[i + 1], r = prev ? p.cut - prev.cut : null, per = prev && p.n - prev.n > 1 ? " (" + (p.n - prev.n) + " sieges)" : "";
-      return "<tr><td>" + p.n + "</td><td>" + esc(p.at ? fmtDate(p.at, false) : "") + '</td><td class="num">' + p.cut + '</td><td class="num">' + (r == null ? "—" : (r >= 0 ? "+" : "\u2212") + Math.abs(r) + per) + '</td><td class="num">' + p.target + "</td></tr>";
+      return "<tr><td>" + (p.n === 0 ? "Start" : p.n) + "</td><td>" + esc(p.at ? fmtDate(p.at, false) : "") + '</td><td class="num">' + p.cut + '</td><td class="num">' + (r == null ? "—" : (r >= 0 ? "+" : "\u2212") + Math.abs(r) + per) + '</td><td class="num">' + p.target + "</td></tr>";
     }).join("") : '<tr class="empty"><td colspan="5">No results this season yet.</td></tr>';
     drawTracker();
   }
@@ -329,7 +329,7 @@ footer strong{color:var(--ink);font-weight:600}
     [].forEach.call(s.querySelectorAll(".hit"), function(r){
       var show = function(){
         var p = P[+r.getAttribute("data-i")], prev = P[+r.getAttribute("data-i") - 1], tip = $("trTip");
-        tip.innerHTML = "After siege " + p.n + (p.at ? " · " + esc(fmtDate(p.at, false)) : "") + "<br>32nd place <b>" + p.cut + "</b>" + (prev ? " (" + (p.cut - prev.cut >= 0 ? "+" : "\u2212") + Math.abs(p.cut - prev.cut) + ")" : "") + "<br>Projected cutoff <b>" + p.target + "</b>";
+        tip.innerHTML = (p.n === 0 ? "Season start, after the reset" : "After siege " + p.n) + (p.at ? " · " + esc(fmtDate(p.at, false)) : "") + "<br>32nd place <b>" + p.cut + "</b>" + (prev ? " (" + (p.cut - prev.cut >= 0 ? "+" : "\u2212") + Math.abs(p.cut - prev.cut) + ")" : "") + "<br>Projected cutoff <b>" + p.target + "</b>";
         tip.hidden = false;
         var x = X(p.n), w = tip.offsetWidth;
         tip.style.left = Math.min(Math.max(0, x - w / 2), W - w) + "px";

@@ -665,6 +665,10 @@
    "preseason": false,
    "history": [
     {
+     "left": 26,
+     "cut32": 1246
+    },
+    {
      "left": 25,
      "cut32": 1253,
      "at": "2026-12-04T22:41:00.000Z"
@@ -1190,6 +1194,10 @@
    "awaiting": [],
    "preseason": false,
    "history": [
+    {
+     "left": 26,
+     "cut32": 1241
+    },
     {
      "left": 25,
      "cut32": 1250,
@@ -1717,6 +1725,10 @@
    "preseason": false,
    "history": [
     {
+     "left": 26,
+     "cut32": 1239
+    },
+    {
      "left": 25,
      "cut32": 1249,
      "at": "2026-12-04T13:41:00.000Z"
@@ -2242,6 +2254,10 @@
    "awaiting": [],
    "preseason": false,
    "history": [
+    {
+     "left": 26,
+     "cut32": 1227
+    },
     {
      "left": 25,
      "cut32": 1237,
