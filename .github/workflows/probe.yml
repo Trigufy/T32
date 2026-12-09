@@ -12,25 +12,29 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: probe
-      - name: Fetch guild siege histories
+      - name: Fetch Global leaderboard and top guild histories
         run: |
-          mkdir -p probe5
+          mkdir -p probe6
           UA="sw-t32.com leaderboard updater (+https://sw-t32.com)"
-          n=0
+          for s in global europe asiaChina japanKorea; do
+            curl -sS -A "$UA" -H "Referer: https://swgt.io/leaderboards/siege/" -o "probe6/board_$s.html" -w "%{http_code} %{size_download} board_$s\n" \
+              "https://swgt.io/controllers/leaderboards/ajaxLoadSiege?date=0&server=$s&nocache=$(date +%s%3N)" >> probe6/status.txt || true
+            sleep 2
+          done
+          grep -oE 'guildID=[0-9]+&(amp;)?server=global' probe6/board_global.html | grep -oE '[0-9]+' | awk '!seen[$0]++' | head -90 > probe6/ids.txt
+          wc -l probe6/ids.txt
           while read -r id; do
-            [ -z "$id" ] && continue
-            n=$((n+1))
             curl -sS -A "$UA" -H "Referer: https://swgt.io/leaderboards/siege/guild/?guildID=$id&server=global" -H "X-Requested-With: XMLHttpRequest" \
-              -o "probe5/g_$id.html" -w "%{http_code} %{size_download} $id\n" \
-              "https://swgt.io/controllers/leaderboards/ajaxLoadSiegeGuild?guildID=$id&server=global&nocache=$(date +%s%3N)" >> probe5/status.txt || echo "ERR $id" >> probe5/status.txt
+              -o "probe6/g_$id.html" -w "%{http_code} %{size_download} $id\n" \
+              "https://swgt.io/controllers/leaderboards/ajaxLoadSiegeGuild?guildID=$id&server=global&nocache=$(date +%s%3N)" >> probe6/status.txt || echo "ERR $id" >> probe6/status.txt
             sleep 1.5
-          done < ids.txt
-          awk '{print $1}' probe5/status.txt | sort | uniq -c
-          tar -czf probe5.tgz probe5 && rm -rf probe5 && ls -la probe5.tgz
+          done < probe6/ids.txt
+          awk '{print $1}' probe6/status.txt | sort | uniq -c
+          tar -czf probe6.tgz probe6 && rm -rf probe6
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add probe5.tgz
-          git commit -m "probe5 output" || echo nothing
+          git add probe6.tgz
+          git commit -m "probe6 output" || echo nothing
           git push origin HEAD:probe
