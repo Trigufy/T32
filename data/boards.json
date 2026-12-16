@@ -37,212 +37,212 @@
  "servers": {
   "Global": {
    "key": "global",
-   "lastUpdated": "2026-12-15T19:45:00.000Z",
+   "lastUpdated": "2026-12-16T09:34:00.000Z",
    "rows": [
     [
      1,
      "Malevolent.",
-     1383
+     1396
     ],
     [
      2,
      "Mythril",
-     1374
+     1387
     ],
     [
      3,
      "Λpoca|ypse",
-     1371
+     1384
     ],
     [
      4,
-     "Belligerent",
-     1322
+     "Nu||",
+     1331
     ],
     [
-     4,
+     5,
      "R.E.D",
-     1322
+     1326
     ],
     [
      6,
-     "Nu||",
-     1318
+     "Belligerent",
+     1319
     ],
     [
-     7,
+     6,
      "HypеrАсtive",
-     1306
+     1319
     ],
     [
      8,
      "Candy Shop",
-     1305
+     1313
     ],
     [
      9,
      "B.L.U.E.",
-     1303
+     1311
     ],
     [
      10,
      "Skуfall",
-     1301
+     1309
     ],
     [
      11,
      "Phantøma",
-     1292
+     1307
     ],
     [
-     11,
-     "SKANKS",
-     1292
+     12,
+     "SINfullyDEEP",
+     1304
     ],
     [
      13,
-     "PhongTrao",
-     1291
+     "Ground Zero",
+     1299
     ],
     [
      14,
-     "Adrenalina",
-     1288
+     "Catac|ysm",
+     1298
     ],
     [
-     15,
-     "RuneAddicts",
-     1287
+     14,
+     "SKANKS",
+     1298
     ],
     [
-     15,
-     "SINfullyDEEP",
-     1287
+     16,
+     "BloodRose",
+     1297
     ],
     [
      17,
-     "Zenit Prødigy",
+     "PRO K",
+     1296
+    ],
+    [
+     18,
+     "EternityVN",
+     1295
+    ],
+    [
+     18,
+     "PinkVoid",
+     1295
+    ],
+    [
+     20,
+     "Adrenalina",
+     1294
+    ],
+    [
+     21,
+     "_-RENEGADOS-_",
+     1292
+    ],
+    [
+     21,
+     "Bewitchment",
+     1292
+    ],
+    [
+     21,
+     "OneX",
+     1292
+    ],
+    [
+     24,
+     "Made in Sw",
+     1291
+    ],
+    [
+     25,
+     "Clã Destino",
+     1290
+    ],
+    [
+     25,
+     "PhongTrao",
+     1290
+    ],
+    [
+     25,
+     "V0X POPULI",
+     1290
+    ],
+    [
+     28,
+     "-AMATERASU-",
+     1289
+    ],
+    [
+     28,
+     "Ước",
+     1289
+    ],
+    [
+     30,
+     "IllegallyLucky",
+     1288
+    ],
+    [
+     30,
+     "Royal♠Madness",
+     1288
+    ],
+    [
+     30,
+     "V0X Integritas",
+     1288
+    ],
+    [
+     33,
+     "No Inactives",
+     1287
+    ],
+    [
+     34,
+     "P0i$0π",
      1286
     ],
     [
-     18,
-     "Clã Destino",
-     1284
-    ],
-    [
-     18,
-     "Ground Zero",
-     1284
-    ],
-    [
-     18,
-     "ImperialKing'z",
-     1284
-    ],
-    [
-     21,
-     "-AMATERASU-",
-     1283
-    ],
-    [
-     21,
-     "Catac|ysm",
-     1283
-    ],
-    [
-     23,
-     "BloodRose",
-     1282
-    ],
-    [
-     23,
-     "IllegallyLucky",
-     1282
-    ],
-    [
-     25,
-     "PRO K",
-     1281
-    ],
-    [
-     25,
-     "SūperNøva",
-     1281
-    ],
-    [
-     25,
-     "Summoner's Bar",
-     1281
-    ],
-    [
-     28,
-     "EternityVN",
-     1280
-    ],
-    [
-     28,
-     "Nala",
-     1280
-    ],
-    [
-     28,
-     "P0i$0π",
-     1280
-    ],
-    [
-     28,
-     "PinkVoid",
-     1280
-    ],
-    [
-     28,
+     34,
      "Røll Patrol",
-     1280
+     1286
     ],
     [
-     33,
-     "D.U.E.S.",
-     1279
+     34,
+     "RedAlert",
+     1286
     ],
     [
-     33,
-     "FirëZtorM",
-     1279
+     34,
+     "RuneAddicts",
+     1286
     ],
     [
-     33,
+     38,
+     "⚡Deva Zan⚡",
+     1285
+    ],
+    [
+     38,
+     "Death Cannon",
+     1285
+    ],
+    [
+     38,
      "XcL-AlphaSquad",
-     1279
+     1285
     ],
     [
-     36,
-     "_-RENEGADOS-_",
-     1277
-    ],
-    [
-     36,
-     "Bewitchment",
-     1277
-    ],
-    [
-     36,
-     "Bit Heroes",
-     1277
-    ],
-    [
-     36,
-     "Clã D3stino",
-     1277
-    ],
-    [
-     36,
-     "OneX",
-     1277
-    ],
-    [
-     36,
-     "Syndicate! II",
-     1277
+     38,
+     "Zenit Prødigy",
+     1285
     ],
     [
      42,
@@ -251,42 +251,57 @@
     ],
     [
      42,
-     "Ghostx",
-     1276
+     "RoyalOblivion",
+     1284
     ],
     [
      42,
-     "Made in Sw",
-     1276
+     "VN.ANHEM",
+     1284
     ],
     [
-     42,
+     44,
+     "-AMA2ERASU-",
+     1283
+    ],
+    [
+     44,
+     "Clã D3stino",
+     1283
+    ],
+    [
+     44,
+     "Oz Br Proc",
+     1283
+    ],
+    [
+     44,
+     "Rejected Dream",
+     1283
+    ],
+    [
+     48,
+     "ImperialKing'z",
+     1282
+    ],
+    [
+     48,
+     "Red Star",
+     1282
+    ],
+    [
+     48,
      "S W A G",
-     1276
+     1282
     ],
     [
-     42,
+     48,
      "SayNoMore",
-     1276
-    ],
-    [
-     47,
-     "★THE WOLVEZ★",
-     1275
-    ],
-    [
-     47,
-     "V0X POPULI",
-     1275
+     1282
     ],
     [
      49,
      "繼續廢青",
-     1274
-    ],
-    [
-     49,
-     "Ước",
      1274
     ],
     [
@@ -305,29 +320,54 @@
      1274
     ],
     [
+     52,
+     "༺ Akatsuki ༻",
+     1281
+    ],
+    [
+     52,
+     "★THE WOLVEZ★",
+     1281
+    ],
+    [
+     52,
+     "DroGaÉosBicO",
+     1281
+    ],
+    [
+     52,
+     "FuoBR Family 2",
+     1281
+    ],
+    [
      54,
      "Bug2Us™",
      1273
     ],
     [
-     54,
-     "Noodz & BooTea",
-     1273
+     56,
+     "♤TrumpeD♤",
+     1280
     ],
     [
-     54,
-     "Royal♠Madness",
-     1273
+     56,
+     "Ρlague",
+     1280
     ],
     [
-     54,
-     "V0X Integritas",
-     1273
+     56,
+     "Ephitaph",
+     1280
     ],
     [
-     58,
-     "Drama Club",
-     1272
+     56,
+     "KingsLanding",
+     1280
+    ],
+    [
+     56,
+     "Summoner's Bar",
+     1280
     ],
     [
      58,
@@ -335,29 +375,39 @@
      1272
     ],
     [
-     58,
-     "Grφve",
-     1272
+     61,
+     "™Mugiwaras™",
+     1279
     ],
     [
-     58,
-     "No Inactives",
-     1272
+     61,
+     "FARMS",
+     1279
     ],
     [
-     58,
-     "Rage Gang",
-     1272
+     61,
+     "Kindred Shadow",
+     1279
     ],
     [
-     58,
-     "SENSEI",
-     1272
+     61,
+     "Nala",
+     1279
     ],
     [
-     64,
-     "DecimateLegion",
-     1271
+     61,
+     "Night•Mare",
+     1279
+    ],
+    [
+     61,
+     "Noodz & BooTea",
+     1279
+    ],
+    [
+     61,
+     "SūperNøva",
+     1279
     ],
     [
      64,
@@ -366,37 +416,52 @@
     ],
     [
      64,
-     "Raging Storms",
-     1271
-    ],
-    [
-     64,
-     "RedAlert",
-     1271
-    ],
-    [
-     64,
      "Winterblades",
      1271
     ],
     [
-     69,
-     "⚡Deva Zan⚡",
-     1270
+     68,
+     "[ONE]Krew",
+     1278
     ],
     [
-     69,
-     "Death Cannon",
-     1270
+     68,
+     "Drama Club",
+     1278
+    ],
+    [
+     68,
+     "Extra",
+     1278
+    ],
+    [
+     68,
+     "Grφve",
+     1278
+    ],
+    [
+     68,
+     "NESTLE",
+     1278
+    ],
+    [
+     68,
+     "Rage Gang",
+     1278
+    ],
+    [
+     68,
+     "SENSEI",
+     1278
+    ],
+    [
+     68,
+     "Valiant Reborn",
+     1278
     ],
     [
      69,
      "Death Watch",
-     1270
-    ],
-    [
-     69,
-     "FarmUpBR",
      1270
     ],
     [
@@ -411,28 +476,43 @@
     ],
     [
      75,
-     "It Wasnt Me",
-     1269
-    ],
-    [
-     75,
-     "RoyalOblivion",
-     1269
-    ],
-    [
-     75,
      "Unfair bears!",
      1269
     ],
     [
-     75,
-     "VN.ANHEM",
-     1269
+     76,
+     "★WPARK060★",
+     1277
     ],
     [
-     79,
-     "-AMA2ERASU-",
-     1268
+     76,
+     "Clã D5stino",
+     1277
+    ],
+    [
+     76,
+     "D.U.E.S.",
+     1277
+    ],
+    [
+     76,
+     "DecimateLegion",
+     1277
+    ],
+    [
+     76,
+     "FirëZtorM",
+     1277
+    ],
+    [
+     76,
+     "ScepterBroken",
+     1277
+    ],
+    [
+     76,
+     "Super Salty",
+     1277
     ],
     [
      79,
@@ -441,33 +521,68 @@
     ],
     [
      79,
-     "Oz Br Proc",
-     1268
-    ],
-    [
-     79,
      "Phenix Five",
      1268
     ],
     [
-     79,
-     "Rejected Dream",
-     1268
+     83,
+     "FarmUpBR",
+     1276
     ],
     [
-     79,
-     "Renacidos☆",
-     1268
+     83,
+     "Smoke n play",
+     1276
     ],
     [
-     79,
-     "The Starry Sky",
-     1268
+     85,
+     "BetaWolves",
+     1275
     ],
     [
-     79,
-     "WISDOM",
-     1268
+     85,
+     "Bit Heroes",
+     1275
+    ],
+    [
+     85,
+     "GG DaDa Der",
+     1275
+    ],
+    [
+     85,
+     "HeartBreakKids",
+     1275
+    ],
+    [
+     85,
+     "It Wasnt Me",
+     1275
+    ],
+    [
+     85,
+     "Op: Valkyrie",
+     1275
+    ],
+    [
+     85,
+     "Sacred Stars",
+     1275
+    ],
+    [
+     85,
+     "Sandy",
+     1275
+    ],
+    [
+     85,
+     "Satellite",
+     1275
+    ],
+    [
+     85,
+     "Syndicate! II",
+     1275
     ],
     [
      87,
@@ -486,11 +601,6 @@
     ],
     [
      87,
-     "Red Star",
-     1267
-    ],
-    [
-     87,
      "VN-Challenge",
      1267
     ],
@@ -502,16 +612,6 @@
     [
      93,
      "*RisingHeroes*",
-     1266
-    ],
-    [
-     93,
-     "༺ Akatsuki ༻",
-     1266
-    ],
-    [
-     93,
-     "DroGaÉosBicO",
      1266
     ],
     [
@@ -538,9 +638,44 @@
      93,
      "Trust No One",
      1266
+    ],
+    [
+     95,
+     "Clã D25stino",
+     1274
+    ],
+    [
+     95,
+     "DeM BoYz",
+     1274
+    ],
+    [
+     95,
+     "Ghostx",
+     1274
+    ],
+    [
+     95,
+     "Renacidos☆",
+     1274
+    ],
+    [
+     95,
+     "System",
+     1274
+    ],
+    [
+     95,
+     "The Starry Sky",
+     1274
+    ],
+    [
+     95,
+     "WISDOM",
+     1274
     ]
    ],
-   "remaining": 22,
+   "remaining": 21,
    "awaiting": [],
    "preseason": false,
    "history": [
@@ -567,520 +702,520 @@
      "left": 22,
      "cut32": 1280,
      "at": "2026-12-15T19:45:00.000Z"
+    },
+    {
+     "left": 21,
+     "cut32": 1288,
+     "at": "2026-12-16T09:34:00.000Z"
     }
    ]
   },
   "Europe": {
    "key": "europe",
-   "lastUpdated": "2026-12-15T19:49:00.000Z",
+   "lastUpdated": "2026-12-16T09:19:00.000Z",
    "rows": [
     [
      1,
      "Ørigiи",
-     1426
+     1439
     ],
     [
      2,
      "Aftermath Eu",
-     1411
+     1424
     ],
     [
      3,
      "Smash Brøs.",
-     1371
+     1384
     ],
     [
      4,
      "Doubt",
-     1339
+     1352
     ],
     [
      5,
      "Sacré Cœur 3",
-     1312
+     1325
     ],
     [
      6,
      "Af: Solace",
-     1308
+     1321
     ],
     [
      6,
      "IṨṨΘ⇜",
-     1308
+     1321
     ],
     [
      8,
      "7 Deadly Syns",
-     1300
+     1313
     ],
     [
      9,
      "-Just For Fun-",
-     1292
+     1300
     ],
     [
-     9,
-     "Plan Pew Pew",
-     1292
+     10,
+     "White Walkers",
+     1296
     ],
     [
      11,
-     "Arcadie",
-     1289
+     "-LazYggdrasil-",
+     1294
     ],
     [
      12,
-     "-LazYggdrasil-",
-     1286
+     "First Ørder",
+     1293
     ],
     [
      13,
-     "Tenshi Fighter",
-     1284
+     "[haVoc]",
+     1291
     ],
     [
-     14,
-     "^[O.O]^",
-     1283
-    ],
-    [
-     15,
-     "GodsArmy",
-     1282
+     13,
+     "Plan Pew Pew",
+     1291
     ],
     [
      15,
      "Melødix",
+     1290
+    ],
+    [
+     16,
+     "^[O.O]^",
+     1289
+    ],
+    [
+     16,
+     "Babylon",
+     1289
+    ],
+    [
+     16,
+     "TheOlympians",
+     1289
+    ],
+    [
+     19,
+     "Arcadie",
+     1288
+    ],
+    [
+     19,
+     "ExplodingCats",
+     1288
+    ],
+    [
+     21,
+     "6thElement",
+     1287
+    ],
+    [
+     21,
+     "8th sin",
+     1287
+    ],
+    [
+     21,
+     "DonLegendz",
+     1287
+    ],
+    [
+     24,
+     "-YggdraChill-",
+     1286
+    ],
+    [
+     25,
+     "Ch@péus P@lh@",
+     1285
+    ],
+    [
+     25,
+     "Chow Main",
+     1285
+    ],
+    [
+     25,
+     "Teikøu 2",
+     1285
+    ],
+    [
+     28,
+     "Λstralys",
+     1284
+    ],
+    [
+     28,
+     "Final Emblem",
+     1284
+    ],
+    [
+     28,
+     "My Dirty Hobby",
+     1284
+    ],
+    [
+     31,
+     "L'équipage",
+     1283
+    ],
+    [
+     31,
+     "Ordre 66",
+     1283
+    ],
+    [
+     33,
+     "BrasilianStorm",
      1282
     ],
     [
-     17,
-     "Babylon",
+     33,
+     "CrashOut",
+     1282
+    ],
+    [
+     33,
+     "Pingus",
+     1282
+    ],
+    [
+     33,
+     "Tenshi Fighter",
+     1282
+    ],
+    [
+     37,
+     "ObsidiΛn",
      1281
     ],
     [
-     17,
-     "DonLegendz",
-     1281
-    ],
-    [
-     17,
-     "MadLine",
-     1281
-    ],
-    [
-     17,
-     "The Chaotic",
-     1281
-    ],
-    [
-     17,
-     "White Walkers",
-     1281
-    ],
-    [
-     22,
-     "ShowTime",
+     38,
+     "-BabYggdrasil-",
      1280
     ],
     [
-     23,
-     "-YggdraChill-",
+     38,
+     "Akatsuki•",
+     1280
+    ],
+    [
+     38,
+     "GodsArmy",
+     1280
+    ],
+    [
+     38,
+     "MadLine",
+     1280
+    ],
+    [
+     38,
+     "ShadowSoul",
+     1280
+    ],
+    [
+     38,
+     "The Chaotic",
+     1280
+    ],
+    [
+     44,
+     "AkatsukiDemons",
+     1279
+    ],
+    [
+     44,
+     "Black Blossom",
+     1279
+    ],
+    [
+     44,
+     "Glory Owl",
+     1279
+    ],
+    [
+     44,
+     "L'équipage II",
+     1279
+    ],
+    [
+     48,
+     "-Void-",
      1278
     ],
     [
-     23,
-     "Λstralys",
+     48,
+     "L'académie",
      1278
     ],
     [
-     23,
-     "First Ørder",
+     48,
+     "LegionMon",
      1278
     ],
     [
-     26,
-     "L'équipage",
+     48,
+     "Re Awakening",
+     1278
+    ],
+    [
+     48,
+     "ShowTime",
+     1278
+    ],
+    [
+     53,
+     "=PEACE=",
      1277
     ],
     [
-     26,
+     53,
+     "Chill Hub",
+     1277
+    ],
+    [
+     53,
+     "SpaceSquids",
+     1277
+    ],
+    [
+     56,
+     "•Sinne•",
+     1276
+    ],
+    [
+     56,
+     "Ørder Trident",
+     1276
+    ],
+    [
+     56,
+     "GWars",
+     1276
+    ],
+    [
+     56,
+     "LaStrat'",
+     1276
+    ],
+    [
+     60,
+     "=PEACE 2=",
+     1275
+    ],
+    [
+     60,
+     "Down~",
+     1275
+    ],
+    [
+     60,
+     "ESP Cairos",
+     1275
+    ],
+    [
+     60,
+     "LesTripleBuses",
+     1275
+    ],
+    [
+     60,
      "Moon✗Dawn",
-     1277
+     1275
     ],
     [
-     28,
-     "[haVoc]",
-     1276
+     60,
+     "NeWorldOrder",
+     1275
     ],
     [
-     28,
-     "Pingus",
-     1276
+     60,
+     "Prøject: Zer0",
+     1275
     ],
     [
-     30,
+     60,
+     "Sylvarith",
+     1275
+    ],
+    [
+     68,
      "Kronos7",
      1274
     ],
     [
-     30,
-     "Ordre 66",
-     1275
+     69,
+     "Common Allies",
+     1273
     ],
     [
-     32,
-     "Akatsuki•",
-     1274
+     69,
+     "FW 2",
+     1273
     ],
     [
-     32,
+     69,
+     "PerlaChmielowa",
+     1273
+    ],
+    [
+     69,
+     "Quiquik",
+     1273
+    ],
+    [
+     69,
+     "Tempus",
+     1273
+    ],
+    [
+     69,
+     "YourBunnyWrote",
+     1273
+    ],
+    [
+     75,
+     "ᴍɪꜱꜰɪᴛꜱ",
+     1272
+    ],
+    [
+     75,
+     "Exil",
+     1272
+    ],
+    [
+     75,
+     "French Chaos",
+     1272
+    ],
+    [
+     75,
      "Hunters Wars",
-     1274
-    ],
-    [
-     32,
-     "TheOlympians",
-     1274
-    ],
-    [
-     35,
-     "AkatsukiDemons",
-     1273
-    ],
-    [
-     35,
-     "ExplodingCats",
-     1273
-    ],
-    [
-     35,
-     "RachenĐrachen",
-     1273
-    ],
-    [
-     38,
-     "6thElement",
      1272
     ],
     [
-     38,
-     "8th sin",
+     75,
+     "ImplodingCats",
      1272
     ],
     [
-     38,
-     "L'académie",
+     75,
+     "Les Tchoupis",
      1272
     ],
     [
-     38,
-     "Raoq Gang",
+     75,
+     "OS: Encøre",
      1272
     ],
     [
-     38,
-     "Soepkippen",
+     75,
+     "Out of Ashes",
      1272
     ],
     [
-     43,
-     "Chill Hub",
+     75,
+     "Tensurα",
+     1272
+    ],
+    [
+     84,
+     "30sec.ragequit",
      1271
     ],
     [
-     44,
-     "Ørder Trident",
-     1270
+     84,
+     "Darkanima",
+     1271
     ],
     [
-     44,
-     "AgeOfRespawn",
-     1270
+     84,
+     "RachenĐrachen",
+     1271
     ],
     [
-     44,
-     "Ch@péus P@lh@",
-     1270
+     84,
+     "Rising Stars",
+     1271
     ],
     [
-     44,
-     "Chow Main",
-     1270
+     84,
+     "Ro Brothers",
+     1271
     ],
     [
-     44,
-     "LaStrat'",
-     1270
-    ],
-    [
-     44,
-     "Sun✗Down",
-     1270
-    ],
-    [
-     44,
-     "Teikøu 2",
-     1270
-    ],
-    [
-     51,
-     "Final Emblem",
-     1269
-    ],
-    [
-     51,
-     "My Dirty Hobby",
-     1269
-    ],
-    [
-     51,
-     "NeWorldOrder",
-     1269
-    ],
-    [
-     51,
-     "Prøject: Zer0",
-     1269
-    ],
-    [
-     51,
-     "Westside|Story",
-     1269
-    ],
-    [
-     56,
-     "GameΟver",
-     1268
-    ],
-    [
-     57,
-     "BrasilianFarm",
-     1267
-    ],
-    [
-     57,
-     "BrasilianStorm",
-     1267
-    ],
-    [
-     57,
-     "Common Allies",
-     1267
-    ],
-    [
-     57,
-     "CORYLUS",
-     1267
-    ],
-    [
-     57,
-     "CrashOut",
-     1267
-    ],
-    [
-     57,
-     "Crow's Unit",
-     1267
-    ],
-    [
-     57,
-     "Quiquik",
-     1267
-    ],
-    [
-     57,
-     "Tempus",
-     1267
-    ],
-    [
-     65,
-     "ǤØĐLIKe-",
-     1266
-    ],
-    [
-     65,
-     "Brokendreams",
-     1266
-    ],
-    [
-     65,
-     "ObsidiΛn",
-     1266
-    ],
-    [
-     65,
-     "OS: Encøre",
-     1266
-    ],
-    [
-     69,
-     "-BabYggdrasil-",
-     1265
-    ],
-    [
-     69,
-     "30sec.ragequit",
-     1265
-    ],
-    [
-     69,
-     "Ancestral’s",
-     1265
-    ],
-    [
-     69,
-     "Fraudylon",
-     1265
-    ],
-    [
-     69,
-     "Kⱥᵏegยrยï",
-     1265
-    ],
-    [
-     69,
-     "ProccDiff",
-     1265
-    ],
-    [
-     69,
-     "Scarlet Moon",
-     1265
-    ],
-    [
-     69,
-     "ShadowSoul",
-     1265
-    ],
-    [
-     77,
+     89,
      "1°Orden",
-     1264
+     1270
     ],
     [
-     77,
+     89,
      "6thElementals",
-     1264
+     1270
     ],
     [
-     77,
-     "Black Blossom",
-     1264
-    ],
-    [
-     77,
+     89,
      "ChronoStorm",
-     1264
+     1270
     ],
     [
-     77,
-     "Glory Owl",
-     1264
+     89,
+     "Glüxbärchis",
+     1270
     ],
     [
-     77,
-     "L'équipage II",
-     1264
+     89,
+     "Raoq Gang",
+     1270
     ],
     [
-     77,
-     "Le navire",
-     1264
+     89,
+     "Soepkippen",
+     1270
     ],
     [
-     77,
-     "Unre@l CreW",
-     1264
-    ],
-    [
-     85,
-     "-Void-",
-     1263
-    ],
-    [
-     85,
+     95,
      "Af: Unleashed",
-     1263
+     1269
     ],
     [
-     85,
-     "ANIQUILADORES",
-     1263
+     95,
+     "Eternal~Vitae",
+     1269
     ],
     [
-     85,
-     "LegionMon",
-     1263
+     95,
+     "Harakiri",
+     1269
     ],
     [
-     85,
-     "Re Awakening",
-     1263
+     95,
+     "les papys sw",
+     1269
     ],
     [
-     85,
+     95,
      "Sinless",
-     1263
+     1269
     ],
     [
-     91,
-     "=Peace 3=",
-     1262
-    ],
-    [
-     91,
-     "=PEACE=",
-     1262
-    ],
-    [
-     91,
-     "Falken Odins",
-     1262
-    ],
-    [
-     91,
-     "Kuntaminated",
-     1262
-    ],
-    [
-     91,
-     "PHANTOMS⚡️",
-     1262
-    ],
-    [
-     91,
-     "Raptum",
-     1262
-    ],
-    [
-     91,
-     "SpaceSquids",
-     1262
-    ],
-    [
-     91,
-     "The Ouroboros",
-     1262
-    ],
-    [
-     91,
-     "To Pros",
-     1262
-    ],
-    [
-     100,
-     "Proc & Pray",
-     1261
-    ],
-    [
-     100,
-     "Renaissаnce",
-     1261
+     95,
+     "UmiRules",
+     1269
     ]
    ],
-   "remaining": 22,
+   "remaining": 21,
    "awaiting": [],
    "preseason": false,
    "history": [
@@ -1107,516 +1242,521 @@
      "left": 22,
      "cut32": 1274,
      "at": "2026-12-15T19:49:00.000Z"
+    },
+    {
+     "left": 21,
+     "cut32": 1283,
+     "at": "2026-12-16T09:19:00.000Z"
     }
    ]
   },
   "Asia+China": {
    "key": "asiaChina",
-   "lastUpdated": "2026-12-15T13:18:00.000Z",
+   "lastUpdated": "2026-12-16T06:47:00.000Z",
    "rows": [
     [
      1,
      "ටrphanage",
-     1447
+     1460
     ],
     [
      2,
      "C.O.W",
-     1434
+     1447
     ],
     [
      3,
      "SaiGonFC",
-     1352
+     1358
     ],
     [
      4,
      "-惡魔卡普拉-",
-     1323
+     1331
     ],
     [
      5,
      "Foster's Home",
-     1317
+     1321
     ],
     [
      6,
-     "維護世界和平",
-     1310
+     "Aphroditє",
+     1316
     ],
     [
      7,
-     "Aphroditє",
-     1303
+     "Thích",
+     1310
     ],
     [
      8,
-     "Thích",
-     1297
+     "維護世界和平",
+     1308
     ],
     [
      9,
-     "DΑWΝ",
-     1294
+     "Minerva",
+     1303
     ],
     [
      10,
-     "(SymphoniC)",
-     1289
-    ],
-    [
-     11,
-     "Minerva",
-     1288
-    ],
-    [
-     12,
-     "[▸Exotic◂]",
-     1286
-    ],
-    [
-     12,
      "StormReign",
-     1286
+     1301
+    ],
+    [
+     10,
+     "Zenith",
+     1301
+    ],
+    [
+     12,
+     "SaiGonFC",
+     1299
+    ],
+    [
+     13,
+     "DΑWΝ",
+     1298
     ],
     [
      14,
-     "OuraSlayer",
-     1285
+     "(SymphoniC)",
+     1295
     ],
     [
-     15,
-     "SaiGonFC",
-     1284
+     14,
+     "Try Or Die",
+     1295
     ],
     [
-     15,
-     "Táo.Mèo",
-     1284
+     16,
+     "ɪɴɴøceɴᴛ",
+     1294
     ],
     [
-     15,
-     "Zenith",
-     1284
+     16,
+     "Nón Lá Squad",
+     1294
     ],
     [
-     18,
-     "Maybach",
-     1283
+     16,
+     "Sworns",
+     1294
     ],
     [
      19,
+     "HUE•Family™",
+     1291
+    ],
+    [
+     19,
+     "OuraSlayer",
+     1291
+    ],
+    [
+     21,
+     "Devilmon-VN",
+     1290
+    ],
+    [
+     22,
+     "Maybach",
+     1289
+    ],
+    [
+     23,
      "殺戮薑薑",
-     1282
+     1288
     ],
     [
-     20,
+     24,
      "LUZERN",
-     1281
+     1287
     ],
     [
-     21,
-     "InsulaAdventum",
-     1280
+     24,
+     "Red Sun",
+     1287
     ],
     [
-     21,
-     "Try Or Die",
-     1280
-    ],
-    [
-     21,
+     26,
      "Singularity",
      1286
     ],
     [
-     24,
-     "ɪɴɴøceɴᴛ",
-     1279
-    ],
-    [
-     24,
-     "Nón Lá Squad",
-     1279
-    ],
-    [
-     24,
-     "Sworns",
-     1279
+     27,
+     "[▸Exotic◂]",
+     1285
     ],
     [
      27,
-     "Valor",
+     "ERA★Gαmιng",
+     1285
+    ],
+    [
+     29,
+     "-WinterFell-",
+     1284
+    ],
+    [
+     30,
+     "流芳千古",
+     1283
+    ],
+    [
+     30,
+     "Elder Ash Tree",
+     1283
+    ],
+    [
+     30,
+     "Táo.Mèo",
+     1283
+    ],
+    [
+     33,
+     "เมเปิน",
+     1282
+    ],
+    [
+     33,
+     "Aurora_",
+     1282
+    ],
+    [
+     33,
+     "Lazy Baby",
+     1282
+    ],
+    [
+     36,
+     "~Lamb of God~",
+     1281
+    ],
+    [
+     36,
+     "LAZY＿MONSTERS",
+     1281
+    ],
+    [
+     36,
+     "pokky!",
+     1281
+    ],
+    [
+     39,
+     "-༺℀aTraᶻ༻-",
+     1280
+    ],
+    [
+     40,
+     "維護宇宙和平",
+     1279
+    ],
+    [
+     40,
+     "GENＺ",
+     1279
+    ],
+    [
+     40,
+     "MAGIC ACADEMY",
+     1279
+    ],
+    [
+     40,
+     "Snom™",
+     1279
+    ],
+    [
+     44,
+     "InsulaAdventum",
      1278
     ],
     [
-     28,
-     "Nόn Lá Squad",
+     44,
+     "Last Shine",
+     1278
+    ],
+    [
+     44,
+     "PhoenixVN",
+     1278
+    ],
+    [
+     47,
+     "櫻花林中の秘密",
      1277
     ],
     [
-     29,
-     "[ExpeЯience]",
-     1276
-    ],
-    [
-     29,
-     "HUE•Family™",
-     1276
-    ],
-    [
-     31,
-     "神盾局",
-     1275
-    ],
-    [
-     31,
-     "Devilmon-VN",
-     1275
-    ],
-    [
-     33,
-     "維護宇宙和平",
-     1273
-    ],
-    [
-     33,
-     "Snom™",
-     1273
-    ],
-    [
-     33,
-     "VN•HN",
-     1273
-    ],
-    [
-     36,
-     "Flash Renegade",
-     1272
-    ],
-    [
-     36,
-     "Red Sun",
-     1272
-    ],
-    [
-     38,
-     "櫻花林中の秘密",
-     1271
-    ],
-    [
-     38,
-     "4im3",
-     1271
-    ],
-    [
-     38,
-     "RETRACTOR",
-     1271
-    ],
-    [
-     38,
-     "The Company",
-     1271
-    ],
-    [
-     42,
-     "慈善基金會",
-     1270
-    ],
-    [
-     42,
-     "Endure~TH",
-     1270
-    ],
-    [
-     42,
-     "ERA★Gαmιng",
-     1270
-    ],
-    [
-     42,
-     "Indo Knights",
-     1270
-    ],
-    [
-     42,
-     "UяєKα⁹⁹⁹",
-     1270
-    ],
-    [
      47,
-     "-WinterFell-",
-     1269
-    ],
-    [
-     47,
-     "祖冰藍館",
-     1269
-    ],
-    [
-     47,
-     "CrusaderFlick",
-     1269
-    ],
-    [
-     50,
-     "流芳千古",
-     1268
-    ],
-    [
-     50,
-     "༒HOT•HEAD༒",
-     1268
-    ],
-    [
-     50,
-     "BlueWingz",
-     1268
-    ],
-    [
-     50,
-     "Elder Ash Tree",
-     1268
-    ],
-    [
-     50,
-     "Lazy Time",
-     1268
-    ],
-    [
-     50,
-     "Unholy Order",
-     1268
-    ],
-    [
-     56,
-     "昔日榮耀",
-     1267
-    ],
-    [
-     56,
-     "เมเปิน",
-     1267
-    ],
-    [
-     56,
-     "Abyssal",
-     1267
-    ],
-    [
-     56,
-     "Aurora_",
-     1267
-    ],
-    [
-     56,
-     "Lazy Baby",
-     1267
-    ],
-    [
-     56,
-     "OXOX",
-     1267
-    ],
-    [
-     62,
-     "[VN]FullHouse",
-     1266
-    ],
-    [
-     62,
-     "➰HάRєM➰",
-     1266
-    ],
-    [
-     62,
-     "꧁PLUNDERER꧂",
-     1266
-    ],
-    [
-     62,
-     "~Lamb of God~",
-     1266
-    ],
-    [
-     62,
-     "AvengerX",
-     1266
-    ],
-    [
-     62,
-     "LAZY＿MONSTERS",
-     1266
-    ],
-    [
-     62,
-     "Milk",
-     1266
-    ],
-    [
-     62,
-     "pokky!",
-     1266
-    ],
-    [
-     71,
-     "-༺℀aTraᶻ༻-",
-     1265
-    ],
-    [
-     71,
-     "NooName™",
-     1265
-    ],
-    [
-     73,
-     "!3itchHearts",
-     1264
-    ],
-    [
-     73,
-     "燦藍星空",
-     1264
-    ],
-    [
-     73,
-     "Deadly $ins",
-     1264
-    ],
-    [
-     73,
-     "GENＺ",
-     1264
-    ],
-    [
-     73,
-     "MAGIC ACADEMY",
-     1264
-    ],
-    [
-     73,
-     "NeverLanD",
-     1264
-    ],
-    [
-     73,
-     "Onepiecehaitac",
-     1264
-    ],
-    [
-     73,
-     "shikigami",
-     1264
-    ],
-    [
-     81,
-     "Đất Cảng",
-     1263
-    ],
-    [
-     81,
-     "殺戮蔥蔥",
-     1263
-    ],
-    [
-     81,
-     "ข้าวหอม",
-     1263
-    ],
-    [
-     81,
-     "Burning Hells",
-     1263
-    ],
-    [
-     81,
-     "Last Shine",
-     1263
-    ],
-    [
-     81,
-     "PhoenixVN",
-     1263
-    ],
-    [
-     81,
-     "Sin city",
-     1263
-    ],
-    [
-     88,
-     ".diversity.",
-     1262
-    ],
-    [
-     88,
-     "[SW] Legacy",
-     1262
-    ],
-    [
-     88,
-     "*Alamat*",
-     1262
-    ],
-    [
-     88,
      "玩物寶貝",
-     1262
+     1277
     ],
     [
-     88,
-     "&sum;voxer",
-     1262
-    ],
-    [
-     88,
-     "Betrayed",
-     1262
-    ],
-    [
-     88,
-     "DEBOYs",
-     1262
-    ],
-    [
-     88,
+     47,
      "Oxyɢᴇɴᴛ²",
-     1262
+     1277
     ],
     [
-     88,
+     47,
      "Sovereign.",
-     1262
+     1277
     ],
     [
-     88,
+     47,
      "Vn-pro2022",
-     1262
+     1277
     ],
     [
-     98,
-     "AussieKing",
-     1261
+     52,
+     "慈善基金會",
+     1276
     ],
     [
-     98,
+     52,
+     "Endure~TH",
+     1276
+    ],
+    [
+     52,
+     "Mèo.Méo.Meo",
+     1276
+    ],
+    [
+     52,
+     "Sky&Sea",
+     1276
+    ],
+    [
+     52,
      "Thánh Địa",
-     1261
+     1276
     ],
     [
-     98,
-     "xDarkx",
-     1261
+     52,
+     "UяєKα⁹⁹⁹",
+     1276
+    ],
+    [
+     52,
+     "Valor",
+     1276
+    ],
+    [
+     59,
+     "G_sᴛʀɪɴɢ",
+     1275
+    ],
+    [
+     59,
+     "Nόn Lá Squad",
+     1275
+    ],
+    [
+     61,
+     "[ExpeЯience]",
+     1274
+    ],
+    [
+     61,
+     "༒HOT•HEAD༒",
+     1274
+    ],
+    [
+     61,
+     "AllForYou",
+     1274
+    ],
+    [
+     61,
+     "Lazy Time",
+     1274
+    ],
+    [
+     61,
+     "Vechnost",
+     1274
+    ],
+    [
+     66,
+     "和光同塵",
+     1273
+    ],
+    [
+     66,
+     "昔日榮耀",
+     1273
+    ],
+    [
+     66,
+     "神盾局",
+     1273
+    ],
+    [
+     66,
+     "Abyssal",
+     1273
+    ],
+    [
+     66,
+     "Bear Society",
+     1273
+    ],
+    [
+     66,
+     "OXOX",
+     1273
+    ],
+    [
+     72,
+     "[VN]FullHouse",
+     1272
+    ],
+    [
+     72,
+     "กบน้อย2",
+     1272
+    ],
+    [
+     72,
+     "ห้องVIP",
+     1272
+    ],
+    [
+     72,
+     "꧁PLUNDERER꧂",
+     1272
+    ],
+    [
+     72,
+     "ΣternaL",
+     1272
+    ],
+    [
+     72,
+     "Hauz.Bauz",
+     1272
+    ],
+    [
+     72,
+     "Milk",
+     1272
+    ],
+    [
+     72,
+     "SHINKEN",
+     1272
+    ],
+    [
+     72,
+     "TânThếGiới",
+     1272
+    ],
+    [
+     72,
+     "u210",
+     1272
+    ],
+    [
+     82,
+     "-Serendipity-",
+     1271
+    ],
+    [
+     82,
+     "Đoàn_Kết",
+     1271
+    ],
+    [
+     82,
+     "Gia Đình",
+     1271
+    ],
+    [
+     82,
+     "VN•HN",
+     1271
+    ],
+    [
+     86,
+     "燦藍星空",
+     1270
+    ],
+    [
+     86,
+     "Brothers VN",
+     1270
+    ],
+    [
+     86,
+     "Faco",
+     1270
+    ],
+    [
+     86,
+     "Flash Renegade",
+     1270
+    ],
+    [
+     86,
+     "NeverLanD",
+     1270
+    ],
+    [
+     86,
+     "Onepiecehaitac",
+     1270
+    ],
+    [
+     86,
+     "shikigami",
+     1270
+    ],
+    [
+     86,
+     "TACTICS",
+     1270
+    ],
+    [
+     94,
+     "隨風",
+     1269
+    ],
+    [
+     94,
+     "AE••3Miền",
+     1269
+    ],
+    [
+     94,
+     "Daydreamers.Ph",
+     1269
+    ],
+    [
+     94,
+     "Frontier X",
+     1269
+    ],
+    [
+     94,
+     "Magnetic",
+     1269
+    ],
+    [
+     94,
+     "RETRACTOR",
+     1269
+    ],
+    [
+     94,
+     "The Company",
+     1269
     ]
    ],
-   "remaining": 22,
-   "awaiting": [
-    {
-     "start": "2026-12-14",
-     "end": "2026-12-15"
-    }
-   ],
+   "remaining": 21,
+   "awaiting": [],
    "preseason": false,
    "history": [
     {
@@ -1642,6 +1782,11 @@
      "left": 22,
      "cut32": 1275,
      "at": "2026-12-15T13:18:00.000Z"
+    },
+    {
+     "left": 21,
+     "cut32": 1283,
+     "at": "2026-12-16T06:47:00.000Z"
     }
    ]
   },
