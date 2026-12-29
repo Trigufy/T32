@@ -37,7 +37,7 @@
  "servers": {
   "Global": {
    "key": "global",
-   "lastUpdated": "2026-12-29T17:29:00.000Z",
+   "lastUpdated": "2026-12-29T23:54:00.000Z",
    "rows": [
     [
      1,
@@ -591,263 +591,268 @@
     {
      "left": 18,
      "cut32": 1314,
-     "at": "2026-12-29T17:29:00.000Z"
+     "at": "2026-12-29T23:54:00.000Z"
     }
    ]
   },
   "Europe": {
    "key": "europe",
-   "lastUpdated": "2026-12-29T17:28:00.000Z",
+   "lastUpdated": "2026-12-29T23:54:00.000Z",
    "rows": [
     [
      1,
      "Ørigiи",
-     1478
+     1491
     ],
     [
      2,
      "Aftermath Eu",
-     1445
+     1458
     ],
     [
      3,
      "Smash Brøs.",
-     1400
+     1404
     ],
     [
      4,
      "Doubt",
-     1375
+     1388
     ],
     [
      5,
      "Sacré Cœur 3",
-     1364
+     1377
     ],
     [
      6,
      "IṨṨΘ⇜",
-     1339
+     1352
     ],
     [
      7,
      "Af: Solace",
-     1335
+     1343
     ],
     [
      8,
-     "DonLegendz",
-     1332
+     "7 Deadly Syns",
+     1341
     ],
     [
      9,
-     "Babylon",
-     1327
+     "First Ørder",
+     1339
     ],
     [
      10,
-     "7 Deadly Syns",
-     1326
+     "-Just For Fun-",
+     1337
     ],
     [
      11,
-     "First Ørder",
-     1324
+     "[haVoc]",
+     1335
     ],
     [
      12,
-     "-Just For Fun-",
-     1322
+     "Babylon",
+     1333
     ],
     [
      13,
-     "[haVoc]",
-     1320
+     "DonLegendz",
+     1331
     ],
     [
-     13,
-     "Λstralys",
-     1320
+     14,
+     "-LazYggdrasil-",
+     1329
     ],
     [
-     13,
+     15,
      "NeWorldOrder",
-     1320
+     1328
     ],
     [
-     13,
+     15,
      "Prøject: Zer0",
-     1320
+     1328
     ],
     [
      17,
-     "Plan Pew Pew",
-     1319
+     "My Dirty Hobby",
+     1326
     ],
     [
      18,
-     "TheOlympians",
+     "BrasilianStorm",
+     1324
+    ],
+    [
+     18,
+     "GodsArmy",
+     1324
+    ],
+    [
+     20,
+     "-YggdraChill-",
+     1322
+    ],
+    [
+     21,
+     "8th sin",
+     1321
+    ],
+    [
+     22,
+     "L'équipage",
+     1320
+    ],
+    [
+     23,
+     "Λstralys",
+     1319
+    ],
+    [
+     24,
+     "Ørder Trident",
      1318
     ],
     [
-     19,
-     "-YggdraChill-",
-     1316
-    ],
-    [
-     19,
-     "White Walkers",
-     1316
-    ],
-    [
-     21,
-     "-LazYggdrasil-",
-     1314
-    ],
-    [
-     21,
-     "6thElement",
-     1314
-    ],
-    [
-     21,
-     "L'équipage",
-     1314
-    ],
-    [
      24,
-     "Ch@péus P@lh@",
-     1313
-    ],
-    [
-     24,
-     "To Pros",
-     1313
-    ],
-    [
-     26,
-     "Ørder Trident",
-     1312
-    ],
-    [
-     26,
-     "Melødix",
-     1312
-    ],
-    [
-     28,
-     "^[O.O]^",
-     1311
-    ],
-    [
-     28,
-     "My Dirty Hobby",
-     1311
-    ],
-    [
-     30,
-     "BrasilianStorm",
-     1309
-    ],
-    [
-     30,
-     "GodsArmy",
-     1309
-    ],
-    [
-     30,
-     "Tenshi Fighter",
-     1309
-    ],
-    [
-     33,
-     "Akatsuki•",
-     1307
-    ],
-    [
-     33,
-     "AkatsukiDemons",
-     1307
-    ],
-    [
-     33,
-     "RachenĐrachen",
-     1307
-    ],
-    [
-     36,
-     "8th sin",
-     1306
-    ],
-    [
-     36,
-     "Black Blossom",
-     1306
-    ],
-    [
-     38,
-     "=PEACE=",
-     1305
-    ],
-    [
-     38,
-     "Chow Main",
-     1305
-    ],
-    [
-     38,
-     "Re Awakening",
-     1305
-    ],
-    [
-     38,
-     "ShowTime",
-     1305
-    ],
-    [
-     38,
-     "SpaceSquids",
-     1305
-    ],
-    [
-     38,
-     "Teikøu 2",
-     1305
-    ],
-    [
-     44,
-     "•Sinne•",
-     1304
-    ],
-    [
-     45,
-     "Down~",
-     1303
-    ],
-    [
-     45,
      "Final Emblem",
-     1303
+     1318
+    ],
+    [
+     24,
+     "Melødix",
+     1318
+    ],
+    [
+     24,
+     "Plan Pew Pew",
+     1318
+    ],
+    [
+     24,
+     "Proc & Pray",
+     1318
+    ],
+    [
+     29,
+     "^[O.O]^",
+     1317
+    ],
+    [
+     29,
+     "Kronos7",
+     1317
+    ],
+    [
+     29,
+     "LesTripleBuses",
+     1317
+    ],
+    [
+     29,
+     "Ordre 66",
+     1317
+    ],
+    [
+     29,
+     "TheOlympians",
+     1317
+    ],
+    [
+     34,
+     "-BabYggdrasil-",
+     1314
+    ],
+    [
+     34,
+     "Hunters Wars",
+     1314
+    ],
+    [
+     34,
+     "MadLine",
+     1314
+    ],
+    [
+     34,
+     "White Walkers",
+     1314
+    ],
+    [
+     38,
+     "Akatsuki•",
+     1313
+    ],
+    [
+     38,
+     "AkatsukiDemons",
+     1313
+    ],
+    [
+     40,
+     "6thElement",
+     1312
+    ],
+    [
+     40,
+     "Harakiri",
+     1312
+    ],
+    [
+     40,
+     "L'académie",
+     1312
+    ],
+    [
+     40,
+     "Sinless",
+     1312
+    ],
+    [
+     40,
+     "Soepkippen",
+     1312
     ],
     [
      45,
-     "Proc & Pray",
-     1303
+     "=PEACE=",
+     1311
     ],
     [
-     48,
-     "Kronos7",
-     1302
+     45,
+     "Ch@péus P@lh@",
+     1311
     ],
     [
-     48,
-     "LesTripleBuses",
-     1302
+     45,
+     "Chill Hub",
+     1311
     ],
     [
-     48,
-     "Ordre 66",
-     1302
+     45,
+     "Chow Main",
+     1311
+    ],
+    [
+     45,
+     "ShowTime",
+     1311
+    ],
+    [
+     45,
+     "Teikøu 2",
+     1311
+    ],
+    [
+     45,
+     "To Pros",
+     1311
     ],
     [
      51,
@@ -865,9 +870,14 @@
      1301
     ],
     [
-     54,
-     "ᴍɪꜱꜰɪᴛꜱ",
-     1300
+     52,
+     "•Sinne•",
+     1310
+    ],
+    [
+     52,
+     "LaStrat'",
+     1310
     ],
     [
      54,
@@ -880,24 +890,19 @@
      1300
     ],
     [
-     57,
-     "-BabYggdrasil-",
-     1299
+     54,
+     "[PΞΛK]",
+     1309
     ],
     [
-     57,
-     "Hunters Wars",
-     1299
+     54,
+     "=PEACE 2=",
+     1309
     ],
     [
-     57,
-     "MadLine",
-     1299
-    ],
-    [
-     57,
-     "OS: Encøre",
-     1299
+     54,
+     "Westside|Story",
+     1309
     ],
     [
      57,
@@ -906,18 +911,53 @@
     ],
     [
      57,
-     "The Chaotic",
-     1299
+     "DreamyValkyrja",
+     1308
     ],
     [
-     63,
-     "ChronoStorm",
-     1298
+     57,
+     "Moon✗Dawn",
+     1308
     ],
     [
-     63,
-     "ExplodingCats",
-     1298
+     59,
+     "Quiquik",
+     1307
+    ],
+    [
+     59,
+     "Tenshi Fighter",
+     1307
+    ],
+    [
+     61,
+     "ᴍɪꜱꜰɪᴛꜱ",
+     1306
+    ],
+    [
+     61,
+     "Exil",
+     1306
+    ],
+    [
+     61,
+     "ObsidiΛn",
+     1306
+    ],
+    [
+     61,
+     "Rock Bottom",
+     1306
+    ],
+    [
+     61,
+     "Scarlet Moon",
+     1306
+    ],
+    [
+     61,
+     "Tensurα",
+     1306
     ],
     [
      63,
@@ -930,9 +970,44 @@
      1298
     ],
     [
-     63,
-     "Arcadie",
-     1304
+     67,
+     "Darkanima",
+     1305
+    ],
+    [
+     67,
+     "L'équipage Ø",
+     1305
+    ],
+    [
+     67,
+     "Lynx: Eternity",
+     1305
+    ],
+    [
+     67,
+     "OS: Encøre",
+     1305
+    ],
+    [
+     67,
+     "ProccDiff",
+     1305
+    ],
+    [
+     67,
+     "RachenĐrachen",
+     1305
+    ],
+    [
+     67,
+     "Ro Brothers",
+     1305
+    ],
+    [
+     67,
+     "The Chaotic",
+     1305
     ],
     [
      68,
@@ -946,43 +1021,38 @@
     ],
     [
      68,
-     "Af: Unleashed",
-     1297
-    ],
-    [
-     68,
-     "Eternal~Vitae",
-     1297
-    ],
-    [
-     68,
-     "Harakiri",
-     1297
-    ],
-    [
-     68,
-     "L'académie",
-     1297
-    ],
-    [
-     68,
-     "Raoq Gang",
-     1297
-    ],
-    [
-     68,
-     "Sinless",
-     1297
-    ],
-    [
-     68,
-     "Soepkippen",
-     1297
-    ],
-    [
-     68,
      "UmiRules",
      1297
+    ],
+    [
+     75,
+     "Arcadie",
+     1304
+    ],
+    [
+     75,
+     "Black Blossom",
+     1304
+    ],
+    [
+     75,
+     "ChronoStorm",
+     1304
+    ],
+    [
+     75,
+     "DreamerZ",
+     1304
+    ],
+    [
+     75,
+     "ExplodingCats",
+     1304
+    ],
+    [
+     75,
+     "Freakin' Bots",
+     1304
     ],
     [
      78,
@@ -990,39 +1060,29 @@
      1296
     ],
     [
-     78,
-     "AgeOfRespawn",
-     1296
+     81,
+     "Af: Unleashed",
+     1303
     ],
     [
-     78,
-     "Chill Hub",
-     1296
+     81,
+     "Eternal~Vitae",
+     1303
     ],
     [
-     78,
-     "Raptum",
-     1296
+     81,
+     "Raoq Gang",
+     1303
     ],
     [
-     82,
-     "LaStrat'",
-     1295
+     81,
+     "Re Awakening",
+     1303
     ],
     [
-     83,
-     "[PΞΛK]",
-     1294
-    ],
-    [
-     83,
-     "=PEACE 2=",
-     1294
-    ],
-    [
-     83,
-     "ESP Cairos",
-     1294
+     81,
+     "SpaceSquids",
+     1303
     ],
     [
      83,
@@ -1041,22 +1101,47 @@
     ],
     [
      83,
-     "Westside|Story",
-     1294
-    ],
-    [
-     83,
      "Zax Cro club",
      1294
     ],
     [
-     91,
-     "Crow's Unit",
-     1293
+     86,
+     "AgeOfRespawn",
+     1302
+    ],
+    [
+     86,
+     "Eyes of Angel",
+     1302
+    ],
+    [
+     86,
+     "Falken Odins",
+     1302
+    ],
+    [
+     86,
+     "GWars",
+     1302
+    ],
+    [
+     86,
+     "Hellas",
+     1302
+    ],
+    [
+     86,
+     "Raptum",
+     1302
+    ],
+    [
+     86,
+     "Sun✗Down",
+     1302
     ],
     [
      91,
-     "DreamyValkyrja",
+     "Crow's Unit",
      1293
     ],
     [
@@ -1081,13 +1166,48 @@
     ],
     [
      91,
-     "Moon✗Dawn",
+     "Pingus",
      1293
     ],
     [
-     91,
-     "Pingus",
-     1293
+     93,
+     "||Pain&Gain||",
+     1301
+    ],
+    [
+     93,
+     "Af: Fromis",
+     1301
+    ],
+    [
+     93,
+     "Down~",
+     1301
+    ],
+    [
+     93,
+     "Frozen Reign",
+     1301
+    ],
+    [
+     93,
+     "The Endless",
+     1301
+    ],
+    [
+     98,
+     "ESP Cairos",
+     1300
+    ],
+    [
+     98,
+     "MyDirtyHobby²",
+     1300
+    ],
+    [
+     98,
+     "Renaissаnce",
+     1300
     ],
     [
      99,
@@ -1100,7 +1220,7 @@
      1292
     ]
    ],
-   "remaining": 18,
+   "remaining": 17,
    "awaiting": [],
    "preseason": false,
    "history": [
@@ -1147,12 +1267,17 @@
      "left": 18,
      "cut32": 1309,
      "at": "2026-12-29T17:28:00.000Z"
+    },
+    {
+     "left": 17,
+     "cut32": 1317,
+     "at": "2026-12-29T23:54:00.000Z"
     }
    ]
   },
   "Asia+China": {
    "key": "asiaChina",
-   "lastUpdated": "2026-12-29T15:56:00.000Z",
+   "lastUpdated": "2026-12-29T21:55:00.000Z",
    "rows": [
     [
      1,
@@ -1761,11 +1886,6 @@
     ],
     [
      96,
-     "Bear Society",
-     1292
-    ],
-    [
-     96,
      "PHƯỢNGHOÀNG",
      1292
     ]
@@ -1821,7 +1941,7 @@
     {
      "left": 17,
      "cut32": 1315,
-     "at": "2026-12-29T15:56:00.000Z"
+     "at": "2026-12-29T21:55:00.000Z"
     }
    ]
   },
