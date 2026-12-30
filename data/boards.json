@@ -37,237 +37,237 @@
  "servers": {
   "Global": {
    "key": "global",
-   "lastUpdated": "2026-12-30T06:10:00.000Z",
+   "lastUpdated": "2026-12-30T14:55:00.000Z",
    "rows": [
     [
      1,
      "Malevolent.",
-     1419
+     1432
     ],
     [
      2,
-     "Mythril",
-     1417
+     "Λpoca|ypse",
+     1418
     ],
     [
      3,
-     "Λpoca|ypse",
+     "Mythril",
      1414
     ],
     [
      4,
      "R.E.D",
-     1362
+     1375
     ],
     [
      5,
-     "B.L.U.E.",
-     1354
-    ],
-    [
-     6,
      "Belligerent",
-     1353
+     1370
     ],
     [
      6,
+     "B.L.U.E.",
+     1367
+    ],
+    [
+     7,
      "HypеrАсtive",
-     1353
+     1361
     ],
     [
      8,
      "Candy Shop",
-     1345
+     1358
     ],
     [
      9,
      "Nu||",
-     1340
+     1353
     ],
     [
      10,
      "Phantøma",
-     1329
+     1344
     ],
     [
      11,
-     "Ground Zero",
-     1327
+     "SINfullyDEEP",
+     1341
     ],
     [
      12,
-     "SINfullyDEEP",
-     1326
+     "Royal♠Madness",
+     1339
     ],
     [
      13,
      "SKANKS",
-     1325
+     1331
     ],
     [
      14,
-     "Royal♠Madness",
-     1324
+     "RuneAddicts",
+     1330
     ],
     [
-     15,
+     14,
+     "SūperNøva",
+     1330
+    ],
+    [
+     16,
      "Adrenalina",
-     1323
+     1329
     ],
     [
-     15,
+     16,
      "Bewitchment",
-     1323
-    ],
-    [
-     15,
-     "EternityVN",
-     1323
+     1329
     ],
     [
      18,
-     "PinkVoid",
-     1322
+     "D.U.E.S.",
+     1328
     ],
     [
      19,
-     "XcL-AlphaSquad",
+     "PhongTrao",
+     1327
+    ],
+    [
+     20,
+     "Catac|ysm",
+     1326
+    ],
+    [
+     20,
+     "Ground Zero",
+     1326
+    ],
+    [
+     20,
+     "Skуfall",
+     1326
+    ],
+    [
+     23,
+     "OneX",
+     1325
+    ],
+    [
+     24,
+     "Clã Destino",
+     1323
+    ],
+    [
+     24,
+     "Ephitaph",
+     1323
+    ],
+    [
+     26,
+     "-AMATERASU-",
+     1322
+    ],
+    [
+     26,
+     "KingsLanding",
+     1322
+    ],
+    [
+     26,
+     "Noodz & BooTea",
+     1322
+    ],
+    [
+     26,
+     "Summoner's Bar",
+     1322
+    ],
+    [
+     30,
+     "Brazil",
      1321
     ],
     [
-     20,
-     "OneX",
-     1319
+     30,
+     "EternityVN",
+     1321
     ],
     [
-     20,
-     "PhongTrao",
-     1319
+     30,
+     "Nala",
+     1321
     ],
     [
-     22,
-     "Clã Destino",
-     1317
-    ],
-    [
-     22,
-     "V0X POPULI",
-     1317
-    ],
-    [
-     24,
-     "-AMATERASU-",
-     1316
-    ],
-    [
-     24,
-     "Summoner's Bar",
-     1316
-    ],
-    [
-     24,
-     "V0X Integritas",
-     1316
-    ],
-    [
-     27,
+     30,
      "P0i$0π",
-     1315
-    ],
-    [
-     27,
-     "RuneAddicts",
-     1315
-    ],
-    [
-     27,
-     "SūperNøva",
-     1315
+     1321
     ],
     [
      30,
-     "Grφve",
-     1314
+     "PinkVoid",
+     1321
     ],
     [
-     30,
-     "Røll Patrol",
-     1314
+     35,
+     "XcL-AlphaSquad",
+     1320
     ],
     [
-     30,
-     "SENSEI",
-     1314
-    ],
-    [
-     33,
-     "D.U.E.S.",
-     1313
-    ],
-    [
-     33,
+     36,
      "Death Cannon",
-     1313
+     1319
     ],
     [
-     35,
-     "_-RENEGADOS-_",
-     1311
+     36,
+     "FirëZtorM",
+     1319
     ],
     [
-     35,
-     "Catac|ysm",
-     1311
+     36,
+     "Zenit Prødigy",
+     1319
     ],
     [
-     35,
-     "Skуfall",
-     1311
+     39,
+     "Bit Heroes",
+     1318
     ],
     [
-     38,
-     "Ghostx",
-     1310
+     39,
+     "Crazy Monkey",
+     1318
     ],
     [
-     38,
-     "Phenix Five",
-     1310
+     39,
+     "HeartBreakKids",
+     1318
     ],
     [
-     40,
-     "ImperialKing'z",
-     1309
-    ],
-    [
-     40,
-     "NovaKings",
-     1309
-    ],
-    [
-     40,
-     "Wild4",
-     1309
+     39,
+     "VN.ANHEM",
+     1318
     ],
     [
      43,
-     "繼續廢青",
-     1308
+     "Oz Br Proc",
+     1317
     ],
     [
-     43,
-     "♤TrumpeD♤",
-     1308
+     44,
+     "Ước",
+     1316
     ],
     [
-     43,
-     "Ephitaph",
-     1308
+     44,
+     "BloodRose",
+     1316
     ],
     [
-     43,
-     "Satellite Lite",
-     1308
+     44,
+     "SuperSaiyajins",
+     1316
     ],
     [
      47,
@@ -281,32 +281,32 @@
     ],
     [
      47,
-     "KingsLanding",
-     1307
+     "ImperialKing'z",
+     1315
     ],
     [
      47,
-     "Night•Mare",
-     1307
+     "NovaKings",
+     1315
     ],
     [
      47,
-     "Noodz & BooTea",
-     1307
+     "V0X Integritas",
+     1315
     ],
     [
-     52,
-     "Brazil",
-     1306
+     47,
+     "V0X POPULI",
+     1315
+    ],
+    [
+     47,
+     "Wild4",
+     1315
     ],
     [
      52,
      "Drama Club",
-     1306
-    ],
-    [
-     52,
-     "Nala",
      1306
     ],
     [
@@ -316,18 +316,43 @@
     ],
     [
      52,
-     "Valiant Reborn",
-     1306
+     "繼續廢青",
+     1314
     ],
     [
-     57,
-     "[ONE]Krew",
-     1305
+     52,
+     "♤TrumpeD♤",
+     1314
     ],
     [
-     57,
-     "Raging Storms",
-     1305
+     52,
+     "BarelySweat",
+     1314
+    ],
+    [
+     52,
+     "Broken souls_",
+     1314
+    ],
+    [
+     52,
+     "Night Black",
+     1314
+    ],
+    [
+     52,
+     "RisenAngels",
+     1314
+    ],
+    [
+     52,
+     "Satellite Lite",
+     1314
+    ],
+    [
+     52,
+     "Zone!!",
+     1314
     ],
     [
      59,
@@ -335,33 +360,18 @@
      1304
     ],
     [
-     59,
-     "FirëZtorM",
-     1304
+     60,
+     "Night•Mare",
+     1313
     ],
     [
-     59,
-     "Zenit Prødigy",
-     1304
-    ],
-    [
-     62,
-     "Bit Heroes",
-     1303
-    ],
-    [
-     62,
-     "Crazy Monkey",
-     1303
+     60,
+     "No Inactives",
+     1313
     ],
     [
      62,
      "FarmUpBR",
-     1303
-    ],
-    [
-     62,
-     "HeartBreakKids",
      1303
     ],
     [
@@ -371,8 +381,48 @@
     ],
     [
      62,
-     "VN.ANHEM",
-     1303
+     "光之聖界",
+     1312
+    ],
+    [
+     62,
+     "Discordians",
+     1312
+    ],
+    [
+     62,
+     "Extra",
+     1312
+    ],
+    [
+     62,
+     "Grφve",
+     1312
+    ],
+    [
+     62,
+     "Røll Patrol",
+     1312
+    ],
+    [
+     62,
+     "RedAlert",
+     1312
+    ],
+    [
+     62,
+     "SENSEI",
+     1312
+    ],
+    [
+     62,
+     "Valiant Reborn",
+     1312
+    ],
+    [
+     62,
+     "Wholesome",
+     1312
     ],
     [
      68,
@@ -386,27 +436,7 @@
     ],
     [
      68,
-     "Clã D3stino",
-     1302
-    ],
-    [
-     68,
-     "Foodgiwaras",
-     1302
-    ],
-    [
-     68,
      "GG DaDa Der",
-     1302
-    ],
-    [
-     68,
-     "Made in Sw",
-     1302
-    ],
-    [
-     68,
-     "Oz Br Proc",
      1302
     ],
     [
@@ -416,33 +446,53 @@
     ],
     [
      68,
-     "Renacidos☆",
-     1302
-    ],
-    [
-     68,
-     "RoyalOblivion",
-     1302
-    ],
-    [
-     68,
      "WISDOM",
      1302
     ],
     [
-     79,
-     "]Apocalypse[",
-     1301
+     71,
+     "[ONE]Krew",
+     1311
     ],
     [
-     79,
-     "Ước",
-     1301
+     71,
+     "★WPARK060★",
+     1311
     ],
     [
-     79,
-     "BloodRose",
-     1301
+     73,
+     "Global Heros",
+     1310
+    ],
+    [
+     73,
+     "S@lopzzz",
+     1310
+    ],
+    [
+     75,
+     "_-RENEGADOS-_",
+     1309
+    ],
+    [
+     75,
+     "It Wasnt Me",
+     1309
+    ],
+    [
+     75,
+     "Roll1More",
+     1309
+    ],
+    [
+     75,
+     "Syndicate! II",
+     1309
+    ],
+    [
+     75,
+     "TrashProc",
+     1309
     ],
     [
      79,
@@ -450,19 +500,49 @@
      1301
     ],
     [
-     79,
-     "SayNoMore",
-     1301
+     80,
+     "-AMA2ERASU-",
+     1308
     ],
     [
-     79,
-     "SuperSaiyajins",
-     1301
+     80,
+     "Clã D3stino",
+     1308
     ],
     [
-     79,
-     "The Starry Sky",
-     1301
+     80,
+     "DeM BoYz",
+     1308
+    ],
+    [
+     80,
+     "Foodgiwaras",
+     1308
+    ],
+    [
+     80,
+     "Ghostx",
+     1308
+    ],
+    [
+     80,
+     "Made in Sw",
+     1308
+    ],
+    [
+     80,
+     "Phenix Five",
+     1308
+    ],
+    [
+     80,
+     "Renacidos☆",
+     1308
+    ],
+    [
+     80,
+     "RoyalOblivion",
+     1308
     ],
     [
      86,
@@ -472,16 +552,6 @@
     [
      87,
      "ᗰIᑎI ᗴᖇᗩ",
-     1299
-    ],
-    [
-     87,
-     "BarelySweat",
-     1299
-    ],
-    [
-     87,
-     "Broken souls_",
      1299
     ],
     [
@@ -496,17 +566,7 @@
     ],
     [
      87,
-     "Night Black",
-     1299
-    ],
-    [
-     87,
      "Nilbog",
-     1299
-    ],
-    [
-     87,
-     "RisenAngels",
      1299
     ],
     [
@@ -520,9 +580,64 @@
      1299
     ],
     [
-     87,
-     "Zone!!",
-     1299
+     89,
+     "]Apocalypse[",
+     1307
+    ],
+    [
+     89,
+     "*RisingHeroes*",
+     1307
+    ],
+    [
+     89,
+     "DGAF",
+     1307
+    ],
+    [
+     89,
+     "ProcChop$",
+     1307
+    ],
+    [
+     89,
+     "Red Star",
+     1307
+    ],
+    [
+     89,
+     "S W A G",
+     1307
+    ],
+    [
+     89,
+     "SayNoMore",
+     1307
+    ],
+    [
+     89,
+     "The Starry Sky",
+     1307
+    ],
+    [
+     97,
+     "★THE WOLVEZ★",
+     1306
+    ],
+    [
+     97,
+     "DroGaÉosBicO",
+     1306
+    ],
+    [
+     97,
+     "FuoBR Family 2",
+     1306
+    ],
+    [
+     97,
+     "Gold⭐️fruit",
+     1306
     ],
     [
      98,
@@ -545,7 +660,7 @@
      1304
     ]
    ],
-   "remaining": 18,
+   "remaining": 17,
    "awaiting": [],
    "preseason": false,
    "history": [
@@ -592,12 +707,17 @@
      "left": 18,
      "cut32": 1314,
      "at": "2026-12-30T06:10:00.000Z"
+    },
+    {
+     "left": 17,
+     "cut32": 1321,
+     "at": "2026-12-30T14:55:00.000Z"
     }
    ]
   },
   "Europe": {
    "key": "europe",
-   "lastUpdated": "2026-12-30T06:20:00.000Z",
+   "lastUpdated": "2026-12-30T15:08:00.000Z",
    "rows": [
     [
      1,
@@ -1151,13 +1271,13 @@
     {
      "left": 17,
      "cut32": 1317,
-     "at": "2026-12-30T06:20:00.000Z"
+     "at": "2026-12-30T15:08:00.000Z"
     }
    ]
   },
   "Asia+China": {
    "key": "asiaChina",
-   "lastUpdated": "2026-12-30T05:58:00.000Z",
+   "lastUpdated": "2026-12-30T15:01:00.000Z",
    "rows": [
     [
      1,
@@ -1711,7 +1831,7 @@
     {
      "left": 17,
      "cut32": 1315,
-     "at": "2026-12-30T05:58:00.000Z"
+     "at": "2026-12-30T15:01:00.000Z"
     }
    ]
   },
