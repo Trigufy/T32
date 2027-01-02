@@ -37,7 +37,7 @@
  "servers": {
   "Global": {
    "key": "global",
-   "lastUpdated": "2027-01-01T17:26:00.000Z",
+   "lastUpdated": "2027-01-01T23:55:00.000Z",
    "rows": [
     [
      1,
@@ -152,16 +152,16 @@
     [
      23,
      "OneX",
-     1342
-    ],
-    [
-     24,
-     "Clã Destino",
-     1323
+     1325
     ],
     [
      24,
      "Ephitaph",
+     1321
+    ],
+    [
+     24,
+     "Clã Destino",
      1323
     ],
     [
@@ -591,43 +591,43 @@
     {
      "left": 17,
      "cut32": 1321,
-     "at": "2027-01-01T17:26:00.000Z"
+     "at": "2027-01-01T23:55:00.000Z"
     }
    ]
   },
   "Europe": {
    "key": "europe",
-   "lastUpdated": "2027-01-01T17:38:00.000Z",
+   "lastUpdated": "2027-01-02T00:06:00.000Z",
    "rows": [
     [
      1,
      "Ørigiи",
-     1491
+     1495
     ],
     [
      2,
      "Aftermath Eu",
-     1458
+     1471
     ],
     [
      3,
      "Smash Brøs.",
-     1404
+     1419
     ],
     [
      4,
      "Doubt",
-     1388
+     1394
     ],
     [
      5,
      "Sacré Cœur 3",
-     1377
+     1390
     ],
     [
      6,
      "IṨṨΘ⇜",
-     1352
+     1365
     ],
     [
      7,
@@ -637,475 +637,470 @@
     [
      8,
      "7 Deadly Syns",
-     1341
+     1354
     ],
     [
      9,
-     "First Ørder",
-     1339
+     "Babylon",
+     1348
     ],
     [
      10,
-     "-Just For Fun-",
-     1337
+     "DonLegendz",
+     1346
     ],
     [
      11,
-     "[haVoc]",
-     1335
+     "First Ørder",
+     1345
     ],
     [
      12,
-     "Babylon",
-     1333
+     "-Just For Fun-",
+     1343
     ],
     [
-     13,
-     "DonLegendz",
-     1331
+     12,
+     "NeWorldOrder",
+     1343
     ],
     [
      14,
-     "-LazYggdrasil-",
-     1329
+     "[haVoc]",
+     1341
     ],
     [
      15,
-     "NeWorldOrder",
-     1328
+     "GodsArmy",
+     1339
     ],
     [
-     15,
-     "Prøject: Zer0",
-     1328
+     16,
+     "L'équipage",
+     1335
     ],
     [
      17,
-     "My Dirty Hobby",
-     1326
+     "Plan Pew Pew",
+     1333
     ],
     [
      18,
-     "BrasilianStorm",
-     1324
+     "^[O.O]^",
+     1332
     ],
     [
-     18,
-     "GodsArmy",
-     1324
+     19,
+     "8th sin",
+     1329
     ],
     [
-     20,
-     "-YggdraChill-",
-     1322
+     19,
+     "MadLine",
+     1329
     ],
     [
      21,
-     "8th sin",
-     1321
+     "-LazYggdrasil-",
+     1328
     ],
     [
-     22,
-     "L'équipage",
-     1320
+     21,
+     "AkatsukiDemons",
+     1328
     ],
     [
      23,
-     "Λstralys",
-     1319
+     "6thElement",
+     1327
     ],
     [
      24,
-     "Ørder Trident",
-     1318
-    ],
-    [
-     24,
-     "Final Emblem",
-     1318
+     "Chow Main",
+     1326
     ],
     [
      24,
      "Melødix",
-     1318
+     1326
     ],
     [
      24,
-     "Plan Pew Pew",
-     1318
+     "Prøject: Zer0",
+     1326
     ],
     [
-     24,
-     "Proc & Pray",
-     1318
+     27,
+     "Λstralys",
+     1325
     ],
     [
-     29,
-     "^[O.O]^",
-     1317
-    ],
-    [
-     29,
-     "Kronos7",
-     1317
-    ],
-    [
-     29,
-     "LesTripleBuses",
-     1317
-    ],
-    [
-     29,
-     "Ordre 66",
-     1317
-    ],
-    [
-     29,
-     "TheOlympians",
-     1317
-    ],
-    [
-     34,
-     "-BabYggdrasil-",
-     1314
-    ],
-    [
-     34,
-     "Hunters Wars",
-     1314
-    ],
-    [
-     34,
-     "MadLine",
-     1314
-    ],
-    [
-     34,
-     "White Walkers",
-     1314
-    ],
-    [
-     38,
-     "Akatsuki•",
-     1313
-    ],
-    [
-     38,
-     "AkatsukiDemons",
-     1313
-    ],
-    [
-     40,
-     "6thElement",
-     1312
-    ],
-    [
-     40,
-     "Harakiri",
-     1312
-    ],
-    [
-     40,
-     "L'académie",
-     1312
-    ],
-    [
-     40,
-     "Sinless",
-     1312
-    ],
-    [
-     40,
-     "Soepkippen",
-     1312
-    ],
-    [
-     45,
-     "=PEACE=",
-     1311
-    ],
-    [
-     45,
-     "Ch@péus P@lh@",
-     1311
-    ],
-    [
-     45,
-     "Chill Hub",
-     1311
-    ],
-    [
-     45,
-     "Chow Main",
-     1311
-    ],
-    [
-     45,
-     "ShowTime",
-     1311
-    ],
-    [
-     45,
-     "Teikøu 2",
-     1311
-    ],
-    [
-     45,
-     "To Pros",
-     1311
-    ],
-    [
-     52,
-     "•Sinne•",
-     1310
-    ],
-    [
-     52,
+     27,
      "LaStrat'",
+     1325
+    ],
+    [
+     27,
+     "My Dirty Hobby",
+     1325
+    ],
+    [
+     30,
+     "[PΞΛK]",
+     1324
+    ],
+    [
+     30,
+     "=PEACE 2=",
+     1324
+    ],
+    [
+     30,
+     "Westside|Story",
+     1324
+    ],
+    [
+     33,
+     "Kronos7",
+     1323
+    ],
+    [
+     33,
+     "LesTripleBuses",
+     1323
+    ],
+    [
+     33,
+     "Ordre 66",
+     1323
+    ],
+    [
+     36,
+     "BrasilianStorm",
+     1322
+    ],
+    [
+     36,
+     "Quiquik",
+     1322
+    ],
+    [
+     38,
+     "-YggdraChill-",
+     1321
+    ],
+    [
+     38,
+     "ᴍɪꜱꜰɪᴛꜱ",
+     1321
+    ],
+    [
+     38,
+     "Exil",
+     1321
+    ],
+    [
+     41,
+     "Lynx: Eternity",
+     1320
+    ],
+    [
+     41,
+     "OS: Encøre",
+     1320
+    ],
+    [
+     41,
+     "White Walkers",
+     1320
+    ],
+    [
+     44,
+     "Akatsuki•",
+     1319
+    ],
+    [
+     44,
+     "Arcadie",
+     1319
+    ],
+    [
+     44,
+     "ExplodingCats",
+     1319
+    ],
+    [
+     47,
+     "Harakiri",
+     1318
+    ],
+    [
+     47,
+     "Raoq Gang",
+     1318
+    ],
+    [
+     47,
+     "Soepkippen",
+     1318
+    ],
+    [
+     50,
+     "Chill Hub",
+     1317
+    ],
+    [
+     50,
+     "Hellas",
+     1317
+    ],
+    [
+     50,
+     "Proc & Pray",
+     1317
+    ],
+    [
+     50,
+     "ShowTime",
+     1317
+    ],
+    [
+     50,
+     "Teikøu 2",
+     1317
+    ],
+    [
+     55,
+     "Ørder Trident",
+     1316
+    ],
+    [
+     55,
+     "Down~",
+     1316
+    ],
+    [
+     55,
+     "Final Emblem",
+     1316
+    ],
+    [
+     55,
+     "Frozen Reign",
+     1316
+    ],
+    [
+     55,
+     "TheOlympians",
+     1316
+    ],
+    [
+     60,
+     "BrasilianFarm",
+     1314
+    ],
+    [
+     60,
+     "Crow's Unit",
+     1314
+    ],
+    [
+     60,
+     "DreamyValkyrja",
+     1314
+    ],
+    [
+     60,
+     "Dunder Mifflin",
+     1314
+    ],
+    [
+     60,
+     "GodsArmy II",
+     1314
+    ],
+    [
+     60,
+     "Lyrix",
+     1314
+    ],
+    [
+     66,
+     "ŌJŌ",
+     1313
+    ],
+    [
+     66,
+     "Brokendreams",
+     1313
+    ],
+    [
+     66,
+     "Common Allies",
+     1313
+    ],
+    [
+     66,
+     "FW 2",
+     1313
+    ],
+    [
+     66,
+     "Les Tchoupis",
+     1313
+    ],
+    [
+     66,
+     "Tempus",
+     1313
+    ],
+    [
+     66,
+     "Tenshi Fighter",
+     1313
+    ],
+    [
+     73,
+     "-BabYggdrasil-",
+     1312
+    ],
+    [
+     73,
+     "Λstralys II",
+     1312
+    ],
+    [
+     73,
+     "Hunters Wars",
+     1312
+    ],
+    [
+     73,
+     "ObsidiΛn",
+     1312
+    ],
+    [
+     73,
+     "Tensurα",
+     1312
+    ],
+    [
+     78,
+     "Glüxbärchis",
+     1311
+    ],
+    [
+     78,
+     "L'équipage II",
+     1311
+    ],
+    [
+     78,
+     "RachenĐrachen",
+     1311
+    ],
+    [
+     78,
+     "Ro Brothers",
+     1311
+    ],
+    [
+     82,
+     "-Void-",
      1310
     ],
     [
-     54,
-     "[PΞΛK]",
-     1309
+     82,
+     "ҽɳιɠɱα2",
+     1310
     ],
     [
-     54,
-     "=PEACE 2=",
-     1309
+     82,
+     "1°Orden",
+     1310
     ],
     [
-     54,
-     "Westside|Story",
-     1309
+     82,
+     "6thElementals",
+     1310
     ],
     [
-     57,
-     "DreamyValkyrja",
-     1308
-    ],
-    [
-     57,
-     "Moon✗Dawn",
-     1308
-    ],
-    [
-     59,
-     "Quiquik",
-     1307
-    ],
-    [
-     59,
-     "Tenshi Fighter",
-     1307
-    ],
-    [
-     61,
-     "ᴍɪꜱꜰɪᴛꜱ",
-     1306
-    ],
-    [
-     61,
-     "Exil",
-     1306
-    ],
-    [
-     61,
-     "ObsidiΛn",
-     1306
-    ],
-    [
-     61,
-     "Rock Bottom",
-     1306
-    ],
-    [
-     61,
-     "Scarlet Moon",
-     1306
-    ],
-    [
-     61,
-     "Tensurα",
-     1306
-    ],
-    [
-     67,
-     "Darkanima",
-     1305
-    ],
-    [
-     67,
-     "L'équipage Ø",
-     1305
-    ],
-    [
-     67,
-     "Lynx: Eternity",
-     1305
-    ],
-    [
-     67,
-     "OS: Encøre",
-     1305
-    ],
-    [
-     67,
-     "ProccDiff",
-     1305
-    ],
-    [
-     67,
-     "RachenĐrachen",
-     1305
-    ],
-    [
-     67,
-     "Ro Brothers",
-     1305
-    ],
-    [
-     67,
-     "The Chaotic",
-     1305
-    ],
-    [
-     75,
-     "Arcadie",
-     1304
-    ],
-    [
-     75,
+     82,
      "Black Blossom",
-     1304
+     1310
     ],
     [
-     75,
-     "ChronoStorm",
-     1304
-    ],
-    [
-     75,
+     82,
      "DreamerZ",
-     1304
+     1310
     ],
     [
-     75,
-     "ExplodingCats",
-     1304
+     82,
+     "L'académie",
+     1310
     ],
     [
-     75,
-     "Freakin' Bots",
-     1304
+     82,
+     "LegionMon",
+     1310
     ],
     [
-     81,
+     82,
+     "Sinless",
+     1310
+    ],
+    [
+     91,
+     "=PEACE=",
+     1309
+    ],
+    [
+     91,
      "Af: Unleashed",
-     1303
+     1309
     ],
     [
-     81,
-     "Eternal~Vitae",
-     1303
+     91,
+     "Ch@péus P@lh@",
+     1309
     ],
     [
-     81,
-     "Raoq Gang",
-     1303
+     91,
+     "Héludia",
+     1309
     ],
     [
-     81,
+     91,
      "Re Awakening",
-     1303
+     1309
     ],
     [
-     81,
+     91,
      "SpaceSquids",
-     1303
+     1309
     ],
     [
-     86,
-     "AgeOfRespawn",
-     1302
+     91,
+     "To Pros",
+     1309
     ],
     [
-     86,
-     "Eyes of Angel",
-     1302
+     98,
+     "Bären Odins",
+     1308
     ],
     [
-     86,
+     98,
      "Falken Odins",
-     1302
-    ],
-    [
-     86,
-     "GWars",
-     1302
-    ],
-    [
-     86,
-     "Hellas",
-     1302
-    ],
-    [
-     86,
-     "Raptum",
-     1302
-    ],
-    [
-     86,
-     "Sun✗Down",
-     1302
-    ],
-    [
-     93,
-     "||Pain&Gain||",
-     1301
-    ],
-    [
-     93,
-     "Af: Fromis",
-     1301
-    ],
-    [
-     93,
-     "Down~",
-     1301
-    ],
-    [
-     93,
-     "Frozen Reign",
-     1301
-    ],
-    [
-     93,
-     "The Endless",
-     1301
+     1308
     ],
     [
      98,
-     "ESP Cairos",
-     1300
-    ],
-    [
-     98,
-     "Imesetys II",
-     1300
-    ],
-    [
-     98,
-     "MyDirtyHobby²",
-     1300
-    ],
-    [
-     98,
-     "Renaissаnce",
-     1300
+     "Léviathan",
+     1308
     ]
    ],
-   "remaining": 17,
+   "remaining": 16,
    "awaiting": [],
    "preseason": false,
    "history": [
@@ -1157,12 +1152,17 @@
      "left": 17,
      "cut32": 1317,
      "at": "2027-01-01T17:38:00.000Z"
+    },
+    {
+     "left": 16,
+     "cut32": 1324,
+     "at": "2027-01-02T00:06:00.000Z"
     }
    ]
   },
   "Asia+China": {
    "key": "asiaChina",
-   "lastUpdated": "2027-01-01T16:46:00.000Z",
+   "lastUpdated": "2027-01-01T21:17:00.000Z",
    "rows": [
     [
      1,
@@ -1826,7 +1826,7 @@
     {
      "left": 16,
      "cut32": 1322,
-     "at": "2027-01-01T16:46:00.000Z"
+     "at": "2027-01-01T21:17:00.000Z"
     }
    ]
   },
